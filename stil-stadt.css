@@ -1,0 +1,117 @@
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:300 900;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;src:url('/schrift/fraunces-300900.woff2') format('woff2')}
+@font-face{font-family:'Geist';font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;src:url('/schrift/geist-400.woff2') format('woff2')}
+@font-face{font-family:'Geist';font-style:normal;font-weight:500;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;src:url('/schrift/geist-500.woff2') format('woff2')}
+@font-face{font-family:'Geist';font-style:normal;font-weight:600;font-display:swap;unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;src:url('/schrift/geist-600.woff2') format('woff2')}
+:root{
+  --papier:#FBF9F5; --band:#F4F1EB; --karte:#FFFFFF;
+  --tinte:#141414; --grau:#5B5B5B; --blass:#8D8D8D;
+  --linie:rgba(17,17,17,.10);
+  --orange:#F5791B; --orange-tief:#E45308;
+  --dunkel:linear-gradient(180deg,#333335 0%,#232325 100%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--papier);color:var(--tinte);
+  font-family:'Geist',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,calc(100% - 44px));margin:0 auto}
+
+/* Kopf */
+.kopf{position:sticky;top:0;z-index:50;background:rgba(251,249,245,.86);
+  backdrop-filter:saturate(1.6) blur(14px);border-bottom:1px solid var(--linie)}
+.kopf-innen{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0}
+.marke{display:flex;align-items:center;gap:10px;text-decoration:none}
+.marke img{height:26px;width:auto}
+.kopf-weg{display:flex;align-items:center;gap:22px}
+.kopf-weg a{font-size:14.5px;color:var(--grau);text-decoration:none}
+.kopf-weg a:hover{color:var(--tinte)}
+@media(max-width:720px){.kopf-weg a{display:none}}
+
+/* Knopf */
+.knopf{display:inline-flex;align-items:center;gap:10px;padding:12px 20px;border-radius:999px;
+  font-size:15px;font-weight:600;text-decoration:none;border:1px solid var(--orange-tief);
+  color:#fff;background:linear-gradient(180deg,#FF7A00 0%,#F04E00 100%);white-space:nowrap}
+.knopf:hover{background:linear-gradient(180deg,#FF8A14 0%,#FF5A00 100%)}
+.knopf-still{background:none;color:var(--tinte);border-color:var(--linie)}
+.knopf-still:hover{background:rgba(17,17,17,.04)}
+.knopf .pfeil{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;
+  background:rgba(255,255,255,.24);font-size:12px}
+.knopf-still .pfeil{background:rgba(17,17,17,.07)}
+
+/* Bausteine */
+.chip{display:inline-flex;align-items:center;gap:9px;padding:7px 15px;border-radius:999px;
+  background:var(--karte);border:1px solid var(--linie);font-size:12px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--grau);font-weight:500}
+.chip i{width:8px;height:8px;border-radius:2px;background:var(--orange);display:block}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,60px)}
+h2{font-size:clamp(27px,3.5vw,40px)}
+h3{font-size:19px;line-height:1.3}
+em.ak{font-style:italic;color:var(--orange-tief)}
+.lead{font-size:clamp(16.5px,1.5vw,19px);color:var(--grau);max-width:62ch}
+.mitte{text-align:center}
+.mitte .lead{margin-left:auto;margin-right:auto}
+section{padding:clamp(56px,7vw,96px) 0}
+.band{background:var(--band);border-top:1px solid var(--linie);border-bottom:1px solid var(--linie)}
+
+/* Hero */
+.hero{padding-top:clamp(42px,5vw,70px)}
+.hero h1{margin-top:20px}
+.hero .lead{margin-top:22px}
+.hero-knoepfe{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+/* Antwortblock, der von KI zitiert werden soll */
+.antwort{background:var(--karte);border:1px solid var(--linie);border-radius:20px;
+  padding:clamp(24px,3vw,34px);margin-top:34px}
+.antwort h2{font-size:clamp(21px,2.2vw,26px)}
+.antwort p{margin:14px 0 0;font-size:17px;color:#2b2b2b}
+.antwort p strong{color:var(--tinte)}
+
+/* Raster */
+.raster{display:grid;gap:18px;margin-top:40px}
+.raster-3{grid-template-columns:repeat(3,1fr)}
+.raster-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){.raster-3,.raster-2{grid-template-columns:1fr}}
+.karte{background:var(--karte);border:1px solid var(--linie);border-radius:20px;padding:26px}
+.karte .nr{font-family:'Fraunces',serif;font-size:13px;color:var(--orange-tief);letter-spacing:.1em}
+.karte h3{margin:12px 0 9px}
+.karte p{margin:0;color:var(--grau);font-size:15px}
+
+/* Liste mit Haken */
+.haken{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:11px}
+.haken li{position:relative;padding-left:33px;font-size:15.5px;color:var(--grau);line-height:1.55}
+.haken li::before{content:"";position:absolute;left:0;top:calc(.775em - 11px);width:22px;height:22px;
+  border-radius:7px;background:rgba(228,83,8,.1);box-shadow:inset 0 0 0 1px rgba(228,83,8,.26)}
+.haken li::after{content:"";position:absolute;left:6.6px;top:calc(.775em - 4.5px);width:9px;height:5px;
+  border-left:1.9px solid var(--orange-tief);border-bottom:1.9px solid var(--orange-tief);
+  transform:rotate(-45deg);border-radius:1px}
+
+/* Dunkler Block */
+.dunkel{background:var(--dunkel);border:1px solid rgba(255,255,255,.1);border-radius:24px;
+  padding:clamp(28px,4vw,46px);color:#fff}
+.dunkel h2{color:#fff}
+.dunkel p{color:rgba(255,255,255,.72)}
+.dunkel .chip{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);color:rgba(255,255,255,.72)}
+
+/* Fragen */
+.frage{border-top:1px solid var(--linie);padding:22px 0}
+.frage:last-child{border-bottom:1px solid var(--linie)}
+.frage h3{font-family:'Geist',sans-serif;font-size:17.5px;font-weight:600;letter-spacing:-.01em}
+.frage p{margin:10px 0 0;color:var(--grau);font-size:15.5px;max-width:74ch}
+
+/* Orte in der Naehe */
+.orte{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.orte a{padding:8px 15px;border-radius:999px;background:var(--karte);border:1px solid var(--linie);
+  font-size:14px;color:var(--grau);text-decoration:none}
+.orte a:hover{color:var(--tinte);border-color:rgba(17,17,17,.2)}
+
+/* Fuss */
+.fuss{background:var(--band);border-top:1px solid var(--linie);padding:50px 0 34px;margin-top:0}
+.fuss-innen{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-start}
+.fuss a{color:var(--grau);text-decoration:none;font-size:14.5px}
+.fuss a:hover{color:var(--tinte)}
+.fuss-weg{display:flex;gap:20px;flex-wrap:wrap}
+.fuss-klein{margin-top:26px;padding-top:20px;border-top:1px solid var(--linie);
+  font-size:13px;color:var(--blass)}

@@ -1,0 +1,107 @@
+# Neukunden Allianz
+
+> Neukunden Allianz ist ein Geschäftsbereich von Fastra One aus Hannover. Wir bauen für Handwerksbetriebe
+> und Dienstleister die Strecke, über die neue Kundenanfragen hereinkommen: Anzeigen bei Meta
+> und Google, ein kurzes Anfrageformular und ein fester Ablauf für die Nachverfolgung.
+
+## Was wir machen
+- Leadgenerierung über Meta Ads (Facebook, Instagram) und Google Ads
+- Kampagnen immer auf ein festes regionales Einzugsgebiet ausgerichtet
+- Anfrageformular und Nachfassprozess gehören dazu, nicht nur die Anzeige
+- Zielgruppe: Betriebe mit klarem Angebot und freier Kapazität
+
+## Kontakt
+- Inhaber: Paul Niklas Fasterding
+- Anschrift: Am Flachsgraben 9, 30657 Hannover, Deutschland
+- Telefon: +491633781657
+- E-Mail: paul.web@outlook.de
+
+## Seiten
+- [Startseite](https://fastraone.de/): Angebot, Ablauf und Kontakt
+- [Standorte](https://fastraone.de/standorte.html): alle Städte
+- [Impressum](https://fastraone.de/impressum.html)
+- [Datenschutzerklärung](https://fastraone.de/datenschutz.html)
+
+## Standorte
+- [Berlin](https://fastraone.de/neukundengewinnung-berlin.html): Neukundengewinnung für Betriebe in Berlin, Berlin
+- [Hamburg](https://fastraone.de/neukundengewinnung-hamburg.html): Neukundengewinnung für Betriebe in Hamburg, Hamburg
+- [München](https://fastraone.de/neukundengewinnung-muenchen.html): Neukundengewinnung für Betriebe in München, Bayern
+- [Köln](https://fastraone.de/neukundengewinnung-koeln.html): Neukundengewinnung für Betriebe in Köln, Nordrhein-Westfalen
+- [Frankfurt am Main](https://fastraone.de/neukundengewinnung-frankfurt-am-main.html): Neukundengewinnung für Betriebe in Frankfurt am Main, Hessen
+- [Stuttgart](https://fastraone.de/neukundengewinnung-stuttgart.html): Neukundengewinnung für Betriebe in Stuttgart, Baden-Württemberg
+- [Düsseldorf](https://fastraone.de/neukundengewinnung-duesseldorf.html): Neukundengewinnung für Betriebe in Düsseldorf, Nordrhein-Westfalen
+- [Leipzig](https://fastraone.de/neukundengewinnung-leipzig.html): Neukundengewinnung für Betriebe in Leipzig, Sachsen
+- [Dortmund](https://fastraone.de/neukundengewinnung-dortmund.html): Neukundengewinnung für Betriebe in Dortmund, Nordrhein-Westfalen
+- [Essen](https://fastraone.de/neukundengewinnung-essen.html): Neukundengewinnung für Betriebe in Essen, Nordrhein-Westfalen
+- [Bremen](https://fastraone.de/neukundengewinnung-bremen.html): Neukundengewinnung für Betriebe in Bremen, Bremen
+- [Dresden](https://fastraone.de/neukundengewinnung-dresden.html): Neukundengewinnung für Betriebe in Dresden, Sachsen
+- [Hannover](https://fastraone.de/neukundengewinnung-hannover.html): Neukundengewinnung für Betriebe in Hannover, Niedersachsen
+- [Nürnberg](https://fastraone.de/neukundengewinnung-nuernberg.html): Neukundengewinnung für Betriebe in Nürnberg, Bayern
+- [Duisburg](https://fastraone.de/neukundengewinnung-duisburg.html): Neukundengewinnung für Betriebe in Duisburg, Nordrhein-Westfalen
+- [Bochum](https://fastraone.de/neukundengewinnung-bochum.html): Neukundengewinnung für Betriebe in Bochum, Nordrhein-Westfalen
+- [Wuppertal](https://fastraone.de/neukundengewinnung-wuppertal.html): Neukundengewinnung für Betriebe in Wuppertal, Nordrhein-Westfalen
+- [Bielefeld](https://fastraone.de/neukundengewinnung-bielefeld.html): Neukundengewinnung für Betriebe in Bielefeld, Nordrhein-Westfalen
+- [Bonn](https://fastraone.de/neukundengewinnung-bonn.html): Neukundengewinnung für Betriebe in Bonn, Nordrhein-Westfalen
+- [Münster](https://fastraone.de/neukundengewinnung-muenster.html): Neukundengewinnung für Betriebe in Münster, Nordrhein-Westfalen
+- [Mannheim](https://fastraone.de/neukundengewinnung-mannheim.html): Neukundengewinnung für Betriebe in Mannheim, Baden-Württemberg
+- [Karlsruhe](https://fastraone.de/neukundengewinnung-karlsruhe.html): Neukundengewinnung für Betriebe in Karlsruhe, Baden-Württemberg
+- [Augsburg](https://fastraone.de/neukundengewinnung-augsburg.html): Neukundengewinnung für Betriebe in Augsburg, Bayern
+- [Wiesbaden](https://fastraone.de/neukundengewinnung-wiesbaden.html): Neukundengewinnung für Betriebe in Wiesbaden, Hessen
+- [Mönchengladbach](https://fastraone.de/neukundengewinnung-moenchengladbach.html): Neukundengewinnung für Betriebe in Mönchengladbach, Nordrhein-Westfalen
+- [Gelsenkirchen](https://fastraone.de/neukundengewinnung-gelsenkirchen.html): Neukundengewinnung für Betriebe in Gelsenkirchen, Nordrhein-Westfalen
+- [Braunschweig](https://fastraone.de/neukundengewinnung-braunschweig.html): Neukundengewinnung für Betriebe in Braunschweig, Niedersachsen
+- [Kiel](https://fastraone.de/neukundengewinnung-kiel.html): Neukundengewinnung für Betriebe in Kiel, Schleswig-Holstein
+- [Aachen](https://fastraone.de/neukundengewinnung-aachen.html): Neukundengewinnung für Betriebe in Aachen, Nordrhein-Westfalen
+- [Chemnitz](https://fastraone.de/neukundengewinnung-chemnitz.html): Neukundengewinnung für Betriebe in Chemnitz, Sachsen
+- [Halle (Saale)](https://fastraone.de/neukundengewinnung-halle.html): Neukundengewinnung für Betriebe in Halle (Saale), Sachsen-Anhalt
+- [Magdeburg](https://fastraone.de/neukundengewinnung-magdeburg.html): Neukundengewinnung für Betriebe in Magdeburg, Sachsen-Anhalt
+- [Freiburg im Breisgau](https://fastraone.de/neukundengewinnung-freiburg-im-breisgau.html): Neukundengewinnung für Betriebe in Freiburg im Breisgau, Baden-Württemberg
+- [Krefeld](https://fastraone.de/neukundengewinnung-krefeld.html): Neukundengewinnung für Betriebe in Krefeld, Nordrhein-Westfalen
+- [Mainz](https://fastraone.de/neukundengewinnung-mainz.html): Neukundengewinnung für Betriebe in Mainz, Rheinland-Pfalz
+- [Lübeck](https://fastraone.de/neukundengewinnung-luebeck.html): Neukundengewinnung für Betriebe in Lübeck, Schleswig-Holstein
+- [Erfurt](https://fastraone.de/neukundengewinnung-erfurt.html): Neukundengewinnung für Betriebe in Erfurt, Thüringen
+- [Oberhausen](https://fastraone.de/neukundengewinnung-oberhausen.html): Neukundengewinnung für Betriebe in Oberhausen, Nordrhein-Westfalen
+- [Rostock](https://fastraone.de/neukundengewinnung-rostock.html): Neukundengewinnung für Betriebe in Rostock, Mecklenburg-Vorpommern
+- [Kassel](https://fastraone.de/neukundengewinnung-kassel.html): Neukundengewinnung für Betriebe in Kassel, Hessen
+- [Hagen](https://fastraone.de/neukundengewinnung-hagen.html): Neukundengewinnung für Betriebe in Hagen, Nordrhein-Westfalen
+- [Potsdam](https://fastraone.de/neukundengewinnung-potsdam.html): Neukundengewinnung für Betriebe in Potsdam, Brandenburg
+- [Saarbrücken](https://fastraone.de/neukundengewinnung-saarbruecken.html): Neukundengewinnung für Betriebe in Saarbrücken, Saarland
+- [Hamm](https://fastraone.de/neukundengewinnung-hamm.html): Neukundengewinnung für Betriebe in Hamm, Nordrhein-Westfalen
+- [Ludwigshafen am Rhein](https://fastraone.de/neukundengewinnung-ludwigshafen-am-rhein.html): Neukundengewinnung für Betriebe in Ludwigshafen am Rhein, Rheinland-Pfalz
+- [Mülheim an der Ruhr](https://fastraone.de/neukundengewinnung-muelheim-an-der-ruhr.html): Neukundengewinnung für Betriebe in Mülheim an der Ruhr, Nordrhein-Westfalen
+- [Oldenburg](https://fastraone.de/neukundengewinnung-oldenburg.html): Neukundengewinnung für Betriebe in Oldenburg, Niedersachsen
+- [Osnabrück](https://fastraone.de/neukundengewinnung-osnabrueck.html): Neukundengewinnung für Betriebe in Osnabrück, Niedersachsen
+- [Leverkusen](https://fastraone.de/neukundengewinnung-leverkusen.html): Neukundengewinnung für Betriebe in Leverkusen, Nordrhein-Westfalen
+- [Heidelberg](https://fastraone.de/neukundengewinnung-heidelberg.html): Neukundengewinnung für Betriebe in Heidelberg, Baden-Württemberg
+- [Darmstadt](https://fastraone.de/neukundengewinnung-darmstadt.html): Neukundengewinnung für Betriebe in Darmstadt, Hessen
+- [Solingen](https://fastraone.de/neukundengewinnung-solingen.html): Neukundengewinnung für Betriebe in Solingen, Nordrhein-Westfalen
+- [Regensburg](https://fastraone.de/neukundengewinnung-regensburg.html): Neukundengewinnung für Betriebe in Regensburg, Bayern
+- [Herne](https://fastraone.de/neukundengewinnung-herne.html): Neukundengewinnung für Betriebe in Herne, Nordrhein-Westfalen
+- [Paderborn](https://fastraone.de/neukundengewinnung-paderborn.html): Neukundengewinnung für Betriebe in Paderborn, Nordrhein-Westfalen
+- [Neuss](https://fastraone.de/neukundengewinnung-neuss.html): Neukundengewinnung für Betriebe in Neuss, Nordrhein-Westfalen
+- [Ingolstadt](https://fastraone.de/neukundengewinnung-ingolstadt.html): Neukundengewinnung für Betriebe in Ingolstadt, Bayern
+- [Offenbach am Main](https://fastraone.de/neukundengewinnung-offenbach-am-main.html): Neukundengewinnung für Betriebe in Offenbach am Main, Hessen
+- [Fürth](https://fastraone.de/neukundengewinnung-fuerth.html): Neukundengewinnung für Betriebe in Fürth, Bayern
+- [Würzburg](https://fastraone.de/neukundengewinnung-wuerzburg.html): Neukundengewinnung für Betriebe in Würzburg, Bayern
+- [Heilbronn](https://fastraone.de/neukundengewinnung-heilbronn.html): Neukundengewinnung für Betriebe in Heilbronn, Baden-Württemberg
+- [Ulm](https://fastraone.de/neukundengewinnung-ulm.html): Neukundengewinnung für Betriebe in Ulm, Baden-Württemberg
+- [Pforzheim](https://fastraone.de/neukundengewinnung-pforzheim.html): Neukundengewinnung für Betriebe in Pforzheim, Baden-Württemberg
+- [Wolfsburg](https://fastraone.de/neukundengewinnung-wolfsburg.html): Neukundengewinnung für Betriebe in Wolfsburg, Niedersachsen
+- [Göttingen](https://fastraone.de/neukundengewinnung-goettingen.html): Neukundengewinnung für Betriebe in Göttingen, Niedersachsen
+- [Bottrop](https://fastraone.de/neukundengewinnung-bottrop.html): Neukundengewinnung für Betriebe in Bottrop, Nordrhein-Westfalen
+- [Reutlingen](https://fastraone.de/neukundengewinnung-reutlingen.html): Neukundengewinnung für Betriebe in Reutlingen, Baden-Württemberg
+- [Koblenz](https://fastraone.de/neukundengewinnung-koblenz.html): Neukundengewinnung für Betriebe in Koblenz, Rheinland-Pfalz
+- [Bremerhaven](https://fastraone.de/neukundengewinnung-bremerhaven.html): Neukundengewinnung für Betriebe in Bremerhaven, Bremen
+- [Recklinghausen](https://fastraone.de/neukundengewinnung-recklinghausen.html): Neukundengewinnung für Betriebe in Recklinghausen, Nordrhein-Westfalen
+- [Bergisch Gladbach](https://fastraone.de/neukundengewinnung-bergisch-gladbach.html): Neukundengewinnung für Betriebe in Bergisch Gladbach, Nordrhein-Westfalen
+- [Erlangen](https://fastraone.de/neukundengewinnung-erlangen.html): Neukundengewinnung für Betriebe in Erlangen, Bayern
+- [Remscheid](https://fastraone.de/neukundengewinnung-remscheid.html): Neukundengewinnung für Betriebe in Remscheid, Nordrhein-Westfalen
+- [Trier](https://fastraone.de/neukundengewinnung-trier.html): Neukundengewinnung für Betriebe in Trier, Rheinland-Pfalz
+- [Jena](https://fastraone.de/neukundengewinnung-jena.html): Neukundengewinnung für Betriebe in Jena, Thüringen
+- [Salzgitter](https://fastraone.de/neukundengewinnung-salzgitter.html): Neukundengewinnung für Betriebe in Salzgitter, Niedersachsen
+- [Siegen](https://fastraone.de/neukundengewinnung-siegen.html): Neukundengewinnung für Betriebe in Siegen, Nordrhein-Westfalen
+- [Hildesheim](https://fastraone.de/neukundengewinnung-hildesheim.html): Neukundengewinnung für Betriebe in Hildesheim, Niedersachsen
+- [Moers](https://fastraone.de/neukundengewinnung-moers.html): Neukundengewinnung für Betriebe in Moers, Nordrhein-Westfalen
+- [Cottbus](https://fastraone.de/neukundengewinnung-cottbus.html): Neukundengewinnung für Betriebe in Cottbus, Brandenburg
+
+Stand: 2026-11-29
