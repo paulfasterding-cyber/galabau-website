@@ -4,6 +4,6 @@
   "version": "1.0.0",
   "description": "Statische Website von Fastra One. Hostinger fuehrt dieses build-Skript aus und veroeffentlicht nur, was in dist/ landet. Neue Seiten oder PDFs muessen also hier mitkopiert werden, sonst sind sie zwar auf dem Server, aber nicht erreichbar.",
   "scripts": {
-    "build": "rm -rf dist && mkdir -p dist && cp .htaccess *.html *.php *.css *.xml *.txt dist/ && cp -r schrift dist/ && (cp *.mp4 dist/ 2>/dev/null || true) && (cp *.jpg dist/ 2>/dev/null || true) && (cp *.pdf dist/ 2>/dev/null || true) && (cp *.webp dist/ 2>/dev/null || true) && (cp *.png dist/ 2>/dev/null || true) && ls -la dist/ | head -20"
+    "build": "rm -rf dist && mkdir -p dist && cp .htaccess dist/ && cp *.html dist/ && (cp *.php dist/ 2>/dev/null || true) && (cp *.css dist/ 2>/dev/null || true) && (cp *.xml dist/ 2>/dev/null || true) && (cp *.txt dist/ 2>/dev/null || true) && (cp -r schrift dist/ 2>/dev/null || true) && (cp *.mp4 dist/ 2>/dev/null || true) && (cp *.jpg dist/ 2>/dev/null || true) && (cp *.pdf dist/ 2>/dev/null || true) && (cp *.webp dist/ 2>/dev/null || true) && (cp *.png dist/ 2>/dev/null || true) && echo \"dist: $(ls dist | wc -l) Dateien\""
   }
 }
