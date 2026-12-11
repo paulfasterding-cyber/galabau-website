@@ -3,7 +3,7 @@
 # Aufruf aus dem Ordner live/:  python3 werkzeug/stadtseiten.py
 import json, math, os, re, html, datetime
 
-BASIS   = "https://fastraone.de"          # spaeter: https://neukundenallianz.de
+BASIS   = "https://neukundenallianz.de"          # spaeter: https://neukundenallianz.de
 MARKE   = "Neukunden Allianz"
 FIRMA   = "Fastra One"
 ORT     = {"strasse":"Am Flachsgraben 9","plz":"30657","stadt":"Hannover"}

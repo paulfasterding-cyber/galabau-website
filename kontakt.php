@@ -10,7 +10,7 @@ header('Content-Type: application/json; charset=utf-8');
 header('X-Content-Type-Options: nosniff');
 
 const EMPFAENGER   = 'paul.web@outlook.de';
-const ABSENDER     = 'website@fastraone.de';      // muss zur Domain gehoeren, sonst filtern Mailserver
+const ABSENDER     = 'website@neukundenallianz.de';      // muss zur Domain gehoeren, sonst filtern Mailserver
 const BETREFF      = 'Neue Anfrage über die Website';
 const MINDESTZEIT  = 3000;                        // Millisekunden, schneller fuellt nur ein Bot aus
 
