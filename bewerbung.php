@@ -44,7 +44,6 @@ if ($dauer !== '' && (int) $dauer < MINDESTZEIT) {
 
 $name      = zeile('name', 120);
 $telefon   = zeile('telefon', 60);
-$email     = zeile('email', 180);
 $erfahrung = zeile('erfahrung', 60) ?: 'keine Angabe';
 $staerke   = zeile('staerke', 60) ?: 'keine Angabe';
 $text      = str_replace(["\r\n", "\r"], "\n", feld('text', 3000));
@@ -52,19 +51,14 @@ $text      = str_replace(["\r\n", "\r"], "\n", feld('text', 3000));
 if ($name === '' || $telefon === '' || $text === '') {
     raus(false, 'Name, Nummer und Text fehlen.', 422);
 }
-if ($email !== '' && !filter_var($email, FILTER_VALIDATE_EMAIL)) {
-    raus(false, 'Die E-Mail-Adresse sieht nicht gültig aus.', 422);
-}
 
 $zeit = (new DateTimeImmutable('now', new DateTimeZone('Europe/Berlin')))->format('d.m.Y, H:i');
-$mail = $email !== '' ? $email : 'keine Angabe';
 
 $inhalt = <<<TEXT
 Neue Bewerbung als Vertriebler
 
 Name:       {$name}
 Nummer:     {$telefon}
-E-Mail:     {$mail}
 Erfahrung:  {$erfahrung}
 Liegt mehr: {$staerke}
 
@@ -80,9 +74,6 @@ $kopf = [
     'Content-Type: text/plain; charset=UTF-8',
     'Content-Transfer-Encoding: 8bit',
 ];
-if ($email !== '') {
-    $kopf[] = 'Reply-To: ' . $email;
-}
 
 $betreff = mb_encode_mimeheader('Neue Bewerbung Vertrieb: ' . $name, 'UTF-8', 'B', "\r\n");
 
