@@ -108,7 +108,7 @@ def kopf(titel, beschreibung, url, jsonld):
     <a href="/#ablauf">Ablauf</a>
     <a href="/standorte.html">Standorte</a>
   </nav>
-  <a class="knopf" href="/#kontakt">Erstgespräch<span class="pfeil">&rarr;</span></a>
+  <span class="kopf-knoepfe"><a class="knopf knopf-still kundenzugang" href="https://nka-kundenportal.pages.dev" rel="noopener">Kundenzugang</a><a class="knopf" href="/#kontakt">Erstgespräch<span class="pfeil">&rarr;</span></a></span>
 </div></header>
 """
 

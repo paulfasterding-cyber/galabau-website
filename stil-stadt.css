@@ -115,3 +115,6 @@ section{padding:clamp(56px,7vw,96px) 0}
 .fuss-weg{display:flex;gap:20px;flex-wrap:wrap}
 .fuss-klein{margin-top:26px;padding-top:20px;border-top:1px solid var(--linie);
   font-size:13px;color:var(--blass)}
+.kopf-knoepfe{display:flex;align-items:center;gap:8px}
+.knopf.kundenzugang{padding:11px 18px}
+@media (max-width:520px){.kopf-knoepfe{gap:6px}.kopf-knoepfe .knopf{padding:9px 13px;font-size:13px}.kopf-knoepfe .knopf .pfeil{display:none}}
