@@ -124,6 +124,16 @@ details.fq .fq-inhalt{ animation:fq-auf .45s var(--e) both }
   .pc-ik{ width:30px; height:30px } .pc-txt b{ font-size:12.5px } .pc-txt span{ font-size:11px }
 }
 @media (prefers-reduced-motion:reduce){ .portal-chip{ opacity:1; transform:none; transition:none } }
+
+/* ===== Runde 3: ruhiger scrollen (teure Weichzeichner raus) ===== */
+.licht, .gf-licht, .gp-licht, .gp-boden{ filter:none !important }
+.portal-buehne::before{ filter:none !important; background:radial-gradient(50% 50% at 50% 50%, rgba(245,121,27,.22), rgba(245,121,27,.08) 45%, rgba(245,121,27,0) 72%) !important }
+.karte, .gf-karte, .cw-karte, .portal-chip, figcaption, .btn.kundenzugang{ -webkit-backdrop-filter:none !important; backdrop-filter:none !important }
+.portal-chip{ background:rgba(255,255,255,.97) !important }
+.btn.kundenzugang{ background:#FFFFFF !important }
+.stimmen-spur{ will-change:transform }
+.stimmen-spur .foto-lino, .stimmen-spur .foto-bergunde{ filter:none !important }
+.portal-kipp{ backface-visibility:hidden }
 </style>
 <style>
 :root{
@@ -2365,7 +2375,7 @@ footer{ border-top:1px solid rgba(17,17,17,.1); padding:54px 0 0; overflow:hidde
         </div>
         <picture>
           <source media="(max-width:640px)" srcset="portal-dashboard-handy.webp" width="780" height="1380">
-          <img class="portal-bild" src="portal-dashboard.webp" width="2880" height="1800" fetchpriority="high" decoding="async"
+          <img class="portal-bild" src="portal-dashboard-1440.webp" srcset="portal-dashboard-1440.webp 1440w, portal-dashboard.webp 2880w" sizes="(max-width:1240px) 92vw, 1130px" width="2880" height="1800" fetchpriority="high" decoding="async"
             alt="Das Kundenportal von Neukunden Allianz: Leads, Kosten pro Lead und Ausgaben aus Meta und Google auf einen Blick">
         </picture>
       </figure>
