@@ -1,0 +1,262 @@
+[
+{
+ "slug": "garten-und-landschaftsbau",
+ "name": "Garten- und Landschaftsbau",
+ "kurz": "GaLaBau-Betriebe",
+ "h1": "Neue Kunden für Garten- und Landschaftsbauer.",
+ "lead": "Terrassen, Pflaster, Zäune, ganze Gärten: Aufträge mit fünfstelligen Summen, aber Anfragen, die oft nur nach einem Preis für Rasenmähen fragen. Wir bauen die Strecke, über die Gartenbesitzer kommen, die ein echtes Projekt haben.",
+ "problem": "Im GaLaBau ist das Problem selten zu wenig Nachfrage im Frühjahr. Es ist die falsche Nachfrage: Pflegeaufträge zum Kampfpreis, Anfragen ohne Budget und Leute, die nur drei Angebote sammeln wollen. Gleichzeitig ist der Kalender im März voll und im November leer. Eine Kampagne muss also zwei Dinge können: die richtigen Projekte vorsortieren und die Nachfrage so früh holen, dass die Saison schon im Winter verplant ist.",
+ "aufhaenger": [
+  "Vorher und nachher aus deinen eigenen Projekten, nicht aus einer Bilddatenbank",
+  "Ein konkretes Paket, zum Beispiel Terrasse inklusive Unterbau mit festem Zeitraum",
+  "Planung im Winter, Bau im Frühjahr: wer jetzt anfragt, bekommt einen Termin vor der Saison"
+ ],
+ "formular": [
+  "Welches Projekt: Terrasse, Pflaster, Zaun, Bepflanzung oder kompletter Garten?",
+  "Ungefähre Fläche in Quadratmetern",
+  "Gewünschter Zeitraum für den Bau",
+  "Ist ein Budget eingeplant, und in welchem Rahmen?"
+ ],
+ "kanal": "Meta funktioniert im GaLaBau besonders gut, weil Gärten Bilder verkaufen. Ein fertiger Garten im Feed weckt den Wunsch bei Leuten, die gar nicht gesucht haben. Google ergänzt das bei konkreten Suchen wie Terrasse bauen lassen oder Pflasterarbeiten in der Nähe.",
+ "saison": "Die beste Zeit für den Start liegt im Januar und Februar. Dann planen Hausbesitzer ihr Gartenjahr, und du kannst die Aufträge in Ruhe nach Wert sortieren, bevor die Saison beginnt.",
+ "fragen": [
+  ["Lohnt sich Werbung, wenn ich im Frühjahr sowieso ausgebucht bin?", "Gerade dann. Wer ausgebucht ist, kann sich die Aufträge aussuchen. Eine Kampagne, die vorsortiert, sorgt dafür, dass die großen Projekte bei dir landen und nicht die Kleinaufträge, die den Kalender verstopfen. Und sie füllt die ruhigen Monate."],
+  ["Wie verhindere ich Anfragen für reine Pflege, wenn ich Neuanlagen will?", "Über Anzeige und Formular zusammen. Die Anzeige zeigt Projekte, keine Rasenpflege. Das Formular fragt nach Fläche, Zeitraum und Budget. Wer nur einen Gärtner für zwei Stunden sucht, sortiert sich damit selbst aus."],
+  ["Brauche ich gute Fotos von meinen Projekten?", "Sie helfen enorm, weil im Gartenbau das Ergebnis verkauft. Handyfotos von fertigen Projekten reichen aus, wenn Licht und Blickwinkel stimmen. Was wir dafür brauchen, besprechen wir im Erstgespräch."]
+ ]
+},
+{
+ "slug": "dachdecker",
+ "name": "Dachdecker",
+ "kurz": "Dachdeckerbetriebe",
+ "h1": "Neue Kunden für Dachdecker.",
+ "lead": "Eine Dachsanierung ist eine der größten Ausgaben, die ein Hausbesitzer hat. Entsprechend vorsichtig wird entschieden. Wir sorgen dafür, dass die Anfrage bei dir landet und nicht beim ersten Anbieter, der zurückruft.",
+ "problem": "Viele Dachdecker leben von Reparaturen nach dem letzten Sturm und von Empfehlungen. Das ist planbar wie das Wetter. Die lukrativen Aufträge, komplette Neueindeckung, Dämmung, Dachfenster, entstehen bei Leuten, die seit Monaten wissen, dass ihr Dach alt ist, und es vor sich herschieben. Die muss man ansprechen, bevor das Dach undicht ist und dann der Günstigste gewinnt.",
+ "aufhaenger": [
+  "Das Alter des Dachs als Anlass: Dächer aus den 70ern und 80ern sind jetzt dran",
+  "Kostenloser Dach-Check vor Ort als niedrige Einstiegshürde",
+  "Sanierung mit Dämmung: weniger Heizkosten als zweiter Grund neben dem alten Dach"
+ ],
+ "formular": [
+  "Worum geht es: Reparatur, Neueindeckung, Dämmung oder Dachfenster?",
+  "Baujahr des Hauses oder letzte Eindeckung",
+  "Sind Sie Eigentümer des Gebäudes?",
+  "Wann soll es losgehen?"
+ ],
+ "kanal": "Google bringt die dringenden Fälle, also Sturmschaden, undichtes Dach, Notdienst. Meta erreicht die Eigentümer, die über eine Sanierung nachdenken, aber noch nicht suchen. Für planbares Wachstum braucht es meistens beides, mit klarer Trennung, welche Kampagne wofür da ist.",
+ "saison": "Sanierungen werden oft im Winter geplant und im Frühjahr beauftragt. Nach Sturmwochen steigt die Nachfrage nach Reparaturen sprunghaft, und genau dann lohnt es sich, die Google-Kampagne schnell hochzufahren.",
+ "fragen": [
+  ["Kommen über Anzeigen nur kleine Reparaturen rein?", "Nur wenn die Anzeige Reparaturen bewirbt. Für Sanierungen sprechen wir Eigentümer älterer Häuser an und fragen im Formular nach Baujahr und Vorhaben. So erkennst du vor dem Rückruf, ob es um einen Ziegel oder um ein ganzes Dach geht."],
+  ["Ich habe kaum Kapazität. Ergibt eine Kampagne trotzdem Sinn?", "Ja, wenn sie dazu dient, die Auftragsqualität zu heben statt die Menge. Dann geht es um weniger, aber größere Projekte. Wenn du gar keine Luft hast, sagen wir dir das im Erstgespräch ehrlich."],
+  ["Wie schnell muss ich auf eine Anfrage reagieren?", "So schnell wie möglich, am besten am selben Tag. Wer ein Dachproblem meldet, ruft oft mehrere Betriebe an. Der Erste, der sich meldet und einen Termin anbietet, hat einen großen Vorteil."]
+ ]
+},
+{
+ "slug": "sanitaer-und-heizung",
+ "name": "Sanitär und Heizung",
+ "kurz": "SHK-Betriebe",
+ "h1": "Neue Kunden für Sanitär- und Heizungsbauer.",
+ "lead": "Badsanierung, Heizungstausch, Wärmepumpe: große Aufträge, viel Beratungsbedarf und Kunden, die vorher lange recherchieren. Wir bauen die Strecke, über die genau diese Projekte zu dir kommen.",
+ "problem": "Die meisten SHK-Betriebe haben genug Arbeit mit Wartung und Notdienst. Was fehlt, sind planbare Projekte mit gutem Ertrag. Gleichzeitig kosten Beratungstermine ohne Abschluss viel Zeit, gerade beim Heizungstausch, wo Kunden oft erst einmal nur wissen wollen, was möglich ist. Die Kampagne muss also die Neugierigen von den Entschlossenen trennen, bevor du ins Auto steigst.",
+ "aufhaenger": [
+  "Das neue Bad mit festem Zeitraum und einem Ansprechpartner für alle Gewerke",
+  "Heizung älter als 20 Jahre? Ein klarer Anlass statt allgemeiner Energiespartipps",
+  "Was der Tausch für das konkrete Haus bedeutet, statt Fördertabellen in der Anzeige"
+ ],
+ "formular": [
+  "Worum geht es: Bad, Heizungstausch, Wärmepumpe oder etwas anderes?",
+  "Art und Alter der jetzigen Heizung oder Größe des Bads",
+  "Sind Sie Eigentümer der Immobilie?",
+  "Wann soll das Projekt umgesetzt werden?"
+ ],
+ "kanal": "Bei Heizung und Bad wird viel gesucht, deshalb ist Google wichtig. Meta ist stark für die Badsanierung, weil ein schönes Bad im Feed Wünsche weckt. Beim Thema Heizung ändern sich Regeln und Förderungen immer wieder, deshalb halten wir die Anzeigen beim Nutzen fürs Haus und lassen die Förderdetails fürs Gespräch.",
+ "saison": "Heizungsthemen ziehen im Herbst und Winter an, wenn es kalt wird und Rechnungen kommen. Badsanierungen werden eher zum Jahresanfang geplant. Die Kampagne verschiebt das Budget entsprechend.",
+ "fragen": [
+  ["Wie vermeide ich Beratungstermine, aus denen nichts wird?", "Mit einem Formular, das vor dem Termin klärt, ob die Person Eigentümer ist, was sie vorhat und wann. Dazu eine Anzeige, die ein konkretes Ergebnis verspricht statt kostenloser Beratung für alle."],
+  ["Schreibt ihr Förderbeträge in die Anzeigen?", "Nur sehr vorsichtig. Förderungen ändern sich, und eine falsche Zahl in der Anzeige kostet Vertrauen. Wir werben mit dem Nutzen für das Haus und überlassen die genaue Förderung deinem Gespräch."],
+  ["Funktioniert das auch für Wartungsverträge?", "Kann es, aber das ist meistens nicht der beste Einsatz von Werbebudget. Wartungskunden kommen eher über bestehende Kunden. Wir empfehlen die Kampagne für die großen Projekte."]
+ ]
+},
+{
+ "slug": "photovoltaik",
+ "name": "Photovoltaik",
+ "kurz": "Solarteure und PV-Betriebe",
+ "h1": "Neue Kunden für Photovoltaik-Betriebe.",
+ "lead": "Im Solarmarkt wird viel geworben und viel versprochen. Hausbesitzer sind entsprechend skeptisch. Wir bauen eine Strecke, die Vertrauen aufbaut und Anfragen bringt, bei denen das Dach und das Budget wirklich passen.",
+ "problem": "Viele PV-Anfragen aus Werbung sind schwach: Mieter, Dächer mit falscher Ausrichtung, Leute, die nur einen Preis vergleichen wollen. Dazu kommen gekaufte Leads, die gleichzeitig an fünf Betriebe gehen. Wer seine eigene Kampagne hat, bekommt Anfragen, die nur bei ihm landen, und kann über das Formular vorher prüfen, ob sich der Termin lohnt.",
+ "aufhaenger": [
+  "Ein regionaler Betrieb mit eigenen Monteuren statt Callcenter und Subunternehmer",
+  "Echte Anlagen aus der Region mit Foto und Ortsangabe",
+  "Speicher und Wallbox als Anlass für Bestandskunden mit älterer Anlage"
+ ],
+ "formular": [
+  "Sind Sie Eigentümer des Hauses?",
+  "Ausrichtung und ungefähre Größe des Dachs",
+  "Jährlicher Stromverbrauch, wenn bekannt",
+  "Interesse an Speicher oder Wallbox?"
+ ],
+ "kanal": "Meta erreicht Eigentümer, die über eine Anlage nachdenken, und eignet sich gut für Formulare direkt in der App. Google bringt Leute, die schon konkret vergleichen. Weil der Markt laut ist, entscheidet hier mehr als anderswo, wie glaubwürdig die Anzeige wirkt.",
+ "saison": "Das Interesse an Solar steigt meist im Frühjahr und mit jeder Diskussion über Strompreise. Gebaut wird das ganze Jahr, deshalb lohnt es sich, die Kampagne nicht nur in der Hochphase laufen zu lassen.",
+ "fragen": [
+  ["Warum nicht einfach Leads kaufen?", "Gekaufte Leads gehen oft an mehrere Betriebe gleichzeitig, und du konkurrierst über den Preis. Eine eigene Kampagne bringt Anfragen, die nur bei dir ankommen, unter deinem Namen."],
+  ["Wie filtert ihr Mieter und ungeeignete Dächer raus?", "Über das Formular. Die Frage nach Eigentum und Dach kommt früh, und wer nicht passt, bekommt einen freundlichen Hinweis statt eines Termins bei dir."],
+  ["Funktioniert das auch, wenn der Markt gerade schwächer ist?", "Gerade dann lohnt sich eine eigene Strecke, weil die Konkurrenz Budget kürzt. Wie viele Anfragen realistisch sind, hängt von Region und Angebot ab, und das schätzen wir im Erstgespräch ehrlich ein."]
+ ]
+},
+{
+ "slug": "maler",
+ "name": "Maler und Lackierer",
+ "kurz": "Malerbetriebe",
+ "h1": "Neue Kunden für Malerbetriebe.",
+ "lead": "Wohnung streichen kann gefühlt jeder. Genau deshalb landen Malerbetriebe so schnell im Preiskampf. Wir bauen eine Strecke, über die Kunden kommen, die Qualität wollen und dafür bezahlen.",
+ "problem": "Malerarbeiten werden oft als austauschbar wahrgenommen. Wer nur mit sauber und zuverlässig wirbt, klingt wie alle anderen, und dann entscheidet der Preis. Die besseren Aufträge, Fassade, Altbau, Komplettrenovierung vor dem Einzug, brauchen ein Angebot, das einen klaren Grund nennt, warum gerade du.",
+ "aufhaenger": [
+  "Renovierung vor dem Einzug mit festem Fertigstellungstermin",
+  "Fassade mit Vorher-nachher-Bildern aus der eigenen Stadt",
+  "Abdecken, Möbel rücken, Endreinigung inklusive: der Ärger, den sich Kunden sparen wollen"
+ ],
+ "formular": [
+  "Innen, Fassade oder beides?",
+  "Ungefähre Größe: Zimmerzahl oder Quadratmeter",
+  "Bis wann muss es fertig sein?",
+  "Privat oder gewerblich?"
+ ],
+ "kanal": "Meta funktioniert für Maler gut, weil Vorher-nachher-Bilder im Feed stark wirken. Google lohnt sich bei Fassade und bei gewerblichen Kunden. Wichtig ist ein klares Einzugsgebiet, damit keine Anfragen aus Orten kommen, die du nicht anfahren willst.",
+ "saison": "Fassadenarbeiten brauchen trockenes Wetter und werden im Frühjahr geplant. Innenarbeiten laufen das ganze Jahr, oft gebündelt um Umzugstermine zum Monats- und Quartalsende.",
+ "fragen": [
+  ["Wie komme ich aus dem Preiskampf raus?", "Mit einem Angebot, das etwas anderes verspricht als einen niedrigen Preis, zum Beispiel einen festen Termin oder den kompletten Service drumherum. Das bauen wir vor der ersten Anzeige mit dir zusammen."],
+  ["Lohnt sich Werbung auch für kleinere Aufträge?", "Kleine Aufträge rechnen sich über Werbung selten allein. Sinnvoll wird es, wenn die Kampagne auf größere Projekte zielt und kleine Aufträge als Nebenprodukt mitnimmt."],
+  ["Kann ich auch gewerbliche Kunden gewinnen?", "Ja, dafür braucht es aber eine eigene Ansprache. Hausverwaltungen und Gewerbe suchen anders als Privatleute. Das trennen wir in der Kampagne sauber."]
+ ]
+},
+{
+ "slug": "elektriker",
+ "name": "Elektriker",
+ "kurz": "Elektrobetriebe",
+ "h1": "Neue Kunden für Elektriker.",
+ "lead": "Wallbox, Smart Home, Sanierung der Elektrik im Altbau: Elektrobetriebe haben gefragte Leistungen, aber die Anfragen kommen oft ungeplant und klein. Wir bauen die Strecke für die Aufträge, die du wirklich willst.",
+ "problem": "Elektriker werden oft für Kleinigkeiten angerufen: eine Steckdose, eine Lampe, ein Fehler im Sicherungskasten. Das füllt den Tag, bringt aber wenig. Die interessanten Projekte, komplette Elektrosanierung, Wallbox mit Zählerschrank, Smart Home im Neubau, brauchen eine gezielte Ansprache und ein Formular, das sie vorher erkennt.",
+ "aufhaenger": [
+  "Wallbox fertig installiert, inklusive Prüfung des Hausanschlusses",
+  "Altbau-Elektrik: Sicherheit als Anlass, bevor renoviert wird",
+  "Ein fester Termin statt monatelanger Wartezeit"
+ ],
+ "formular": [
+  "Worum geht es: Wallbox, Sanierung, Smart Home oder etwas anderes?",
+  "Baujahr des Gebäudes",
+  "Eigentümer oder Mieter?",
+  "Gewünschter Zeitraum"
+ ],
+ "kanal": "Google bringt die konkreten Suchen, gerade bei Wallbox und Elektroprüfung. Meta eignet sich für Hausbesitzer, die renovieren wollen und noch keinen Elektriker im Kopf haben. Wenn dein Kalender voll ist, zielt die Kampagne nur auf die Projektart, die dir am meisten bringt.",
+ "saison": "Elektroprojekte laufen weitgehend unabhängig von der Jahreszeit. Spitzen gibt es rund um Renovierungen im Frühjahr und wenn neue E-Autos ausgeliefert werden.",
+ "fragen": [
+  ["Wie vermeide ich lauter Kleinstaufträge?", "Die Anzeige bewirbt nur die Projekte, die du willst, und das Formular fragt nach Art und Umfang. Wer eine Lampe aufgehängt haben will, merkt schnell, dass er hier falsch ist."],
+  ["Funktioniert das auch für gewerbliche Kunden?", "Ja, aber mit eigener Kampagne. Gewerbekunden haben andere Fragen und andere Entscheider. Das trennen wir, damit beide Ansprachen funktionieren."],
+  ["Ich finde kaum Personal. Ist mehr Nachfrage dann sinnvoll?", "Mehr Nachfrage nicht unbedingt, bessere schon. Wenn die Kapazität knapp ist, geht es darum, sie mit den Aufträgen zu füllen, die den besten Ertrag bringen."]
+ ]
+},
+{
+ "slug": "tischler-und-schreiner",
+ "name": "Tischler und Schreiner",
+ "kurz": "Tischlereien und Schreinereien",
+ "h1": "Neue Kunden für Tischler und Schreiner.",
+ "lead": "Maßanfertigung ist das Gegenteil von Möbelhaus. Das musst du nicht erklären, das muss man sehen. Wir bauen die Strecke, über die Kunden kommen, die bereit sind, für Einzelstücke zu bezahlen.",
+ "problem": "Tischlereien kämpfen mit einem Missverständnis: Viele Interessenten wissen nicht, was Maßanfertigung kostet, und rechnen mit Möbelhauspreisen. Das kostet dich Zeit in Gesprächen, die nie zu einem Auftrag werden. Die Kampagne muss also Begeisterung wecken und gleichzeitig früh eine realistische Erwartung setzen.",
+ "aufhaenger": [
+  "Einbauschrank unter der Dachschräge: Platz, den kein Möbelhaus nutzt",
+  "Küche oder Ankleide vom Aufmaß bis zur Montage aus einer Hand",
+  "Ein Blick in die Werkstatt: wie ein Stück entsteht"
+ ],
+ "formular": [
+  "Was soll gebaut werden?",
+  "Ungefähre Maße oder Raum",
+  "Welches Budget ist eingeplant?",
+  "Bis wann soll es fertig sein?"
+ ],
+ "kanal": "Meta ist für Tischler der stärkste Kanal, weil Handwerk in Bildern und kurzen Videos wirkt. Google lohnt sich bei klaren Suchen wie Einbauschrank nach Maß oder Treppe bauen lassen. Ein ehrlicher Hinweis zur Preisklasse in der Anzeige spart beiden Seiten Zeit.",
+ "saison": "Einbaumöbel und Küchen werden oft mit Umzug oder Renovierung geplant, viele Anfragen kommen im Herbst für Projekte vor Weihnachten oder im Frühjahr.",
+ "fragen": [
+  ["Wie vermeide ich Anfragen mit Möbelhaus-Erwartungen?", "Indem die Anzeige zeigt, was Maßanfertigung ist, und das Formular nach dem Budget fragt. Wer sich davon abschrecken lässt, wäre im Gespräch ohnehin nicht Kunde geworden."],
+  ["Brauche ich Videos aus der Werkstatt?", "Sie helfen sehr, weil sie zeigen, was du machst. Ein paar kurze Handyvideos reichen oft. Wir sagen dir, worauf es dabei ankommt."],
+  ["Funktioniert das auch für Fenster und Türen?", "Ja, dafür würden wir aber eine eigene Kampagne mit eigenem Angebot bauen, weil die Kunden dort andere Gründe haben."]
+ ]
+},
+{
+ "slug": "fenster-und-tueren",
+ "name": "Fenster und Türen",
+ "kurz": "Fensterbauer und Bauelemente-Händler",
+ "h1": "Neue Kunden für Fensterbauer.",
+ "lead": "Neue Fenster sind eine große, seltene Entscheidung. Die meisten Hausbesitzer machen das ein- oder zweimal im Leben. Wir sorgen dafür, dass du dann der Betrieb bist, der angefragt wird.",
+ "problem": "Fenster werden oft erst getauscht, wenn es zieht, beschlägt oder die Heizkosten weh tun. Bis dahin denkt niemand an den Fensterbauer. Die Kampagne muss diesen Moment vorziehen, mit einem klaren Anlass, und gleichzeitig verhindern, dass nur Preisvergleicher kommen, die drei Angebote einholen und beim billigsten bestellen.",
+ "aufhaenger": [
+  "Zugluft und beschlagene Scheiben als konkretes Erkennungsmerkmal",
+  "Einbruchschutz als zweiter Grund neben der Energie",
+  "Aufmaß, Ausbau, Einbau und Entsorgung aus einer Hand"
+ ],
+ "formular": [
+  "Wie viele Fenster oder Türen?",
+  "Alter der jetzigen Fenster",
+  "Eigentümer oder Mieter?",
+  "Gewünschter Zeitraum"
+ ],
+ "kanal": "Google bringt Hausbesitzer, die schon konkret suchen. Meta erreicht die, die das Thema noch vor sich herschieben. Weil die Entscheidung groß ist, lohnt sich ein Nachfassen über mehrere Wochen besonders.",
+ "saison": "Im Herbst, wenn die Heizperiode beginnt, steigt das Interesse deutlich. Eingebaut wird das ganze Jahr, der Winter ist für Anfragen oft die beste Zeit.",
+ "fragen": [
+  ["Wie gehe ich mit Kunden um, die nur vergleichen?", "Manche vergleichen immer. Ein gutes Angebot mit klarer Leistung, festem Termin und einem Ansprechpartner macht den Vergleich schwer, weil der Preis nicht mehr das Einzige ist, was zählt."],
+  ["Wie lange dauert die Entscheidung bei Fenstern?", "Oft mehrere Wochen. Deshalb ist das Nachfassen so wichtig: eine Erinnerung, ein Beispielprojekt, eine Antwort auf die typischen Fragen. Viele Aufträge entstehen erst beim zweiten oder dritten Kontakt."],
+  ["Kann ich auch Haustüren gezielt bewerben?", "Ja, Haustüren eignen sich sogar besonders gut, weil sie sichtbar sind und schnell Lust auf etwas Neues machen. Dafür bauen wir eine eigene Anzeigengruppe."]
+ ]
+},
+{
+ "slug": "praxen-und-therapeuten",
+ "name": "Praxen und Therapeuten",
+ "kurz": "Praxen für Logopädie, Physiotherapie und Ergotherapie",
+ "h1": "Neue Patienten und Mitarbeiter für Praxen.",
+ "lead": "Praxen haben eine besondere Lage: Werbung für Heilberufe ist eingeschränkt, und gleichzeitig entscheidet die Sichtbarkeit im Stadtteil, wer angerufen wird. Wir bauen eine Strecke, die im Rahmen bleibt und trotzdem wirkt.",
+ "problem": "Für viele Praxen ist nicht der Mangel an Patienten das Problem, sondern die Sichtbarkeit für bestimmte Leistungen, Selbstzahlerangebote oder die Suche nach Fachkräften. Dazu kommt, dass Heilberufe nicht alles bewerben dürfen. Die Kampagne muss sachlich informieren statt reißerisch versprechen, und sie muss lokal sein, weil niemand für die Therapie quer durch die Stadt fährt.",
+ "aufhaenger": [
+  "Freie Termine im Stadtteil, sachlich und ohne Heilversprechen",
+  "Ein bestimmtes Angebot sichtbar machen, zum Beispiel Lerntherapie oder Kurse",
+  "Stellenanzeigen, die zeigen, wie es in der Praxis wirklich ist"
+ ],
+ "formular": [
+  "Für wen ist die Anfrage: Kind, Erwachsener oder Bewerbung?",
+  "Liegt eine Verordnung vor, oder geht es um ein Selbstzahlerangebot?",
+  "Welche Tage und Uhrzeiten passen?",
+  "Wie dürfen wir uns melden?"
+ ],
+ "kanal": "Für Praxen ist die lokale Sichtbarkeit bei Google entscheidend, also Google-Profil und Suchanzeigen im Umkreis. Meta eignet sich vor allem für die Personalsuche und für Kurse. Werberechtliche Grenzen für Heilberufe beachten wir dabei, die finale Prüfung liegt bei dir.",
+ "saison": "Die Nachfrage nach Therapie ist weitgehend gleichmäßig. Für Kurse und Personalsuche lohnen sich der Jahresanfang und die Zeit nach den Sommerferien.",
+ "fragen": [
+  ["Darf eine Praxis überhaupt Werbung schalten?", "Ja, sachliche Information ist erlaubt. Heilversprechen und irreführende Aussagen sind es nicht. Wir formulieren entsprechend zurückhaltend, und du gibst jede Anzeige frei, bevor sie läuft."],
+  ["Hilft das auch bei der Suche nach Therapeuten?", "Oft ist das sogar der größere Hebel. Fachkräfte suchen nicht aktiv, sie scrollen. Eine ehrliche Stellenanzeige auf Instagram und Facebook erreicht genau die, die woanders unzufrieden sind."],
+  ["Was bringt das Google-Profil?", "Sehr viel, weil Patienten im Stadtteil suchen. Ein vollständiges Profil mit echten Bewertungen und aktuellen Zeiten ist oft der schnellste Weg, mehr Anrufe zu bekommen."]
+ ]
+},
+{
+ "slug": "gebaeudereinigung",
+ "name": "Gebäudereinigung",
+ "kurz": "Reinigungsfirmen",
+ "h1": "Neue Kunden für Reinigungsfirmen.",
+ "lead": "Unterhaltsreinigung ist planbarer Umsatz, Monat für Monat. Aber die Verträge sind umkämpft und werden oft über den Preis vergeben. Wir bauen eine Strecke, über die Gewerbekunden kommen, die Verlässlichkeit suchen.",
+ "problem": "In der Gebäudereinigung wechseln Kunden meistens, weil sie mit dem alten Dienstleister unzufrieden sind: Leute kommen nicht, Qualität schwankt, niemand ist erreichbar. Genau da setzt die Kampagne an. Wer nur mit günstig wirbt, gewinnt die Kunden, die beim nächsten günstigeren Angebot wieder gehen.",
+ "aufhaenger": [
+  "Ein fester Ansprechpartner, der ans Telefon geht",
+  "Feste Reinigungskräfte statt wechselnder Gesichter",
+  "Probereinigung oder Begehung als niedrige Einstiegshürde"
+ ],
+ "formular": [
+  "Welches Objekt: Büro, Praxis, Treppenhaus oder etwas anderes?",
+  "Ungefähre Fläche",
+  "Wie oft soll gereinigt werden?",
+  "Ab wann?"
+ ],
+ "kanal": "Google ist für Gewerbekunden der wichtigste Kanal, weil Büroleiter und Hausverwaltungen gezielt suchen, wenn der alte Dienstleister nervt. Meta ergänzt das bei kleineren Betrieben und bei der Personalsuche, die in der Reinigung genauso wichtig ist wie die Kundengewinnung.",
+ "saison": "Verträge werden häufig zum Quartals- oder Jahreswechsel gekündigt und neu vergeben. Die Wochen davor sind die beste Zeit, sichtbar zu sein.",
+ "fragen": [
+  ["Funktioniert Werbung im B2B-Bereich?", "Ja, wenn die Ansprache stimmt. Gewerbekunden wollen wissen, dass es zuverlässig läuft. Eine Anzeige, die genau diesen Schmerz anspricht, funktioniert besser als jede Preisaussage."],
+  ["Kann ich auch Personal über die Kampagne finden?", "Ja, und oft ist das genauso dringend. Dafür bauen wir eine eigene Kampagne, weil Bewerber ganz anders angesprochen werden als Kunden."],
+  ["Lohnen sich auch Privatkunden?", "Das hängt von deinem Modell ab. Privatkunden bringen kleinere Beträge, aber oft schnelle Entscheidungen. Im Erstgespräch schauen wir, was für dich mehr Sinn ergibt."]
+ ]
+}
+]

@@ -66,6 +66,10 @@ SCHRITTE = [
  ("03","Start","Die Anzeigen gehen live. Die ersten Anfragen kommen meist in den ersten Tagen."),
  ("04","Nachschärfen","Wir sehen, welche Anzeige zieht, und verschieben das Budget dorthin."),
 ]
+BRANCHEN = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"branchen.json"),encoding="utf-8"))
+def branchen_links():
+    return "".join(f'<a href="/neukunden-fuer-{b["slug"]}.html">{e(b["name"])}</a>' for b in BRANCHEN)
+
 def fragen(s):
     return [
  (f"Was kostet Neukundengewinnung in {s}?",
@@ -106,6 +110,7 @@ def kopf(titel, beschreibung, url, jsonld):
   <nav class="kopf-weg">
     <a href="/#leistungen">Leistungen</a>
     <a href="/#ablauf">Ablauf</a>
+    <a href="/branchen.html">Branchen</a>
     <a href="/standorte.html">Standorte</a>
   </nav>
   <span class="kopf-knoepfe"><a class="knopf knopf-still kundenzugang" href="https://nka-kundenportal.pages.dev" rel="noopener">Kundenzugang</a><a class="knopf" href="/#kontakt">Erstgespräch<span class="pfeil">&rarr;</span></a></span>
@@ -119,6 +124,7 @@ def fuss(nah_html=""):
     <a class="marke" href="/"><img src="/nka-logo.png" alt="{MARKE}" style="height:24px"></a>
     <div class="fuss-weg">
       <a href="/">Startseite</a>
+      <a href="/branchen.html">Branchen</a>
       <a href="/standorte.html">Standorte</a>
       <a href="/impressum.html">Impressum</a>
       <a href="/datenschutz.html">Datenschutz</a>
@@ -168,6 +174,9 @@ def seite(i, stadt, land, lat, lon, nachbarn):
     fuer = "".join(f"<li>{e(x.format(s=s))}</li>" for x in FUER)
     fragen_html = "".join(f'<div class="frage"><h3>{e(q)}</h3><p>{e(a)}</p></div>' for q,a in fr)
     nah = "".join(f'<a href="/neukundengewinnung-{schnecke(n)}.html">{e(n)}</a>' for n in nachbarn)
+    sitz = ("" if s != ORT["stadt"] else
+      f'<p style="margin-top:14px">Hannover ist unser Sitz: {e(ORT["strasse"])}, {e(ORT["plz"])} {e(ORT["stadt"])}. '
+      'Für Betriebe aus der Region ist deshalb auch ein Termin vor Ort möglich, alle anderen Gespräche laufen per Video.</p>')
 
     nah_block = f"""<section class="band"><div class="wrap">
   <span class="chip"><i></i>In der Nähe</span>
@@ -188,7 +197,7 @@ def seite(i, stadt, land, lat, lon, nachbarn):
   </div>
   <div class="antwort">
     <h2>Wie bekommen Betriebe in {e(s)} planbar neue Anfragen?</h2>
-    <p>{e(ANTWORT[i%len(ANTWORT)].format(s=s))}</p>
+    <p>{e(ANTWORT[i%len(ANTWORT)].format(s=s))}</p>{sitz}
   </div>
 </div></section>
 
@@ -214,6 +223,13 @@ def seite(i, stadt, land, lat, lon, nachbarn):
   </div>
 </div></section>
 
+<section><div class="wrap">
+  <span class="chip"><i></i>Branchen</span>
+  <h2 style="margin-top:18px">Für deine Branche in {e(s)}.</h2>
+  <p class="lead" style="margin-top:16px">Jede Branche hat andere Kunden, andere Einwände und eine andere Saison. So gehen wir in den einzelnen Gewerken vor:</p>
+  <div class="orte">{branchen_links()}<a href="/branchen.html">Alle Branchen</a></div>
+</div></section>
+
 <section class="band"><div class="wrap">
   <span class="chip"><i></i>Häufige Fragen</span>
   <h2 style="margin-top:18px">Was Betriebe aus {e(s)} meistens fragen.</h2>
@@ -231,6 +247,97 @@ def seite(i, stadt, land, lat, lon, nachbarn):
 </main>
 """
     return kopf(titel, besch, url, ld) + koerper + fuss(nah_block)
+
+def branchenseite(b, staedte):
+    url = f"{BASIS}/neukunden-fuer-{b['slug']}.html"
+    titel = f"Neukunden für {b['name']}: Anfragen über Meta und Google | {MARKE}"
+    besch = (f"Neukundengewinnung für {b['kurz']}: Anzeigen bei Meta und Google, ein Formular, das vorsortiert, "
+             f"und Nachfassen, bis der Termin steht. Kostenloses Erstgespräch.")
+    if len(besch) > 175: besch = besch[:172].rsplit(" ",1)[0] + " …"
+    fr = b["fragen"] + [[f"Was kostet Neukundengewinnung für {b['kurz']}?",
+        "Es gibt zwei Posten: unsere Betreuung und das Werbebudget, das direkt an Meta und Google geht. "
+        "Wie hoch beides sein sollte, hängt von Gebiet, Angebot und Auftragswert ab. Im Erstgespräch bekommst du eine konkrete Zahl."]]
+    dienst = {"@context":"https://schema.org","@type":"Service","@id":url+"#dienst",
+       "name":f"Neukundengewinnung für {b['name']}","url":url,"description":besch,
+       "serviceType":"Leadgenerierung über Meta Ads und Google Ads",
+       "audience":{"@type":"BusinessAudience","name":b["kurz"]},
+       "areaServed":{"@type":"Country","name":"Deutschland"},
+       "provider":{"@type":"ProfessionalService","@id":BASIS+"/#firma","name":MARKE,"url":BASIS+"/"}}
+    ld = json.dumps([dienst,
+      {"@context":"https://schema.org","@type":"FAQPage","@id":url+"#fragen",
+       "mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in fr]},
+      {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+         {"@type":"ListItem","position":1,"name":"Startseite","item":BASIS+"/"},
+         {"@type":"ListItem","position":2,"name":"Branchen","item":BASIS+"/branchen.html"},
+         {"@type":"ListItem","position":3,"name":b["name"],"item":url}]}], ensure_ascii=False)
+    auf = "".join(f'<article class="karte"><span class="nr">{n:02d}</span><p>{e(t)}</p></article>' for n,t in enumerate(b["aufhaenger"],1))
+    form = "".join(f"<li>{e(x)}</li>" for x in b["formular"])
+    fragen_html = "".join(f'<div class="frage"><h3>{e(q)}</h3><p>{e(a)}</p></div>' for q,a in fr)
+    andere = "".join(f'<a href="/neukunden-fuer-{x["slug"]}.html">{e(x["name"])}</a>' for x in BRANCHEN if x is not b)
+    gross = "".join(f'<a href="/neukundengewinnung-{schnecke(n)}.html">{e(n)}</a>' for n in staedte[:16])
+    body = f"""
+<main>
+<section class="hero"><div class="wrap">
+  <span class="chip"><i></i>Branche · {e(b['name'])}</span>
+  <h1>{e(b['h1'])}</h1>
+  <p class="lead">{e(b['lead'])}</p>
+  <div class="hero-knoepfe">
+    <a class="knopf" href="/#kontakt">Erstgespräch vereinbaren<span class="pfeil">&rarr;</span></a>
+    <a class="knopf knopf-still" href="/#ablauf">So läuft es ab<span class="pfeil">&rarr;</span></a>
+  </div>
+  <div class="antwort">
+    <h2>Woran die Neukundengewinnung für {e(b['name'])} meistens scheitert.</h2>
+    <p>{e(b['problem'])}</p>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <span class="chip"><i></i>Die Anzeige</span>
+  <h2 style="margin-top:18px">Aufhänger, die in dieser Branche <em class="ak">ziehen</em>.</h2>
+  <p class="lead" style="margin-top:16px">Beispiele, mit denen wir starten würden. Welcher davon in deinem Markt gewinnt, zeigt erst der Test.</p>
+  <div class="raster raster-3">{auf}</div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="raster raster-2" style="margin-top:0;align-items:start;gap:40px">
+    <div>
+      <span class="chip"><i></i>Das Formular</span>
+      <h2 style="margin-top:18px">Fragen, die vorsortieren.</h2>
+      <p class="lead" style="margin-top:16px">Kurz genug fürs Handy, aber so, dass du vor dem Rückruf weißt, worum es geht.</p>
+      <ul class="haken">{form}</ul>
+    </div>
+    <div class="dunkel">
+      <span class="chip"><i></i>Kanäle und Saison</span>
+      <h2 style="margin-top:16px;font-size:clamp(23px,2.6vw,30px);color:#fff">Meta, Google und der richtige Zeitpunkt.</h2>
+      <p style="margin-top:18px;color:rgba(255,255,255,.75)">{e(b['kanal'])}</p>
+      <p style="margin-top:14px;color:rgba(255,255,255,.75)">{e(b['saison'])}</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <span class="chip"><i></i>Häufige Fragen</span>
+  <h2 style="margin-top:18px">Was {e(b['kurz'])} uns meistens fragen.</h2>
+  <div style="margin-top:30px">{fragen_html}</div>
+</div></section>
+
+<section><div class="wrap mitte">
+  <span class="chip"><i></i>Erstgespräch</span>
+  <h2 style="margin-top:18px">20 Minuten, und du weißt, ob es sich für deinen Betrieb <em class="ak">rechnet</em>.</h2>
+  <p class="lead" style="margin-top:16px">Wir schauen uns Angebot, Gebiet und Auftragswert an und sagen dir ehrlich, ob wir helfen können.</p>
+  <div class="hero-knoepfe" style="justify-content:center">
+    <a class="knopf" href="/#kontakt">Anfrage schicken<span class="pfeil">&rarr;</span></a>
+  </div>
+</div></section>
+</main>
+"""
+    nah_block = f"""<section class="band"><div class="wrap">
+  <span class="chip"><i></i>Weitere Branchen</span>
+  <div class="orte" style="margin-top:18px">{andere}<a href="/branchen.html">Alle Branchen</a></div>
+  <span class="chip" style="margin-top:34px"><i></i>Standorte</span>
+  <div class="orte" style="margin-top:18px">{gross}<a href="/standorte.html">Alle Standorte</a></div>
+</div></section>"""
+    return kopf(titel, besch, url, ld) + body + fuss(nah_block)
 
 def main():
     daten = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"staedte.json"),encoding="utf-8"))
@@ -271,7 +378,34 @@ def main():
              url, ld) + body + fuss())
     print("standorte.html geschrieben")
 
-    eintraege = [(BASIS+"/","1.0"),(url,"0.8"),(BASIS+"/impressum.html","0.2"),(BASIS+"/datenschutz.html","0.2")]
+    for b in BRANCHEN:
+        open(os.path.join(ROOT,f"neukunden-fuer-{b['slug']}.html"),"w",encoding="utf-8").write(
+            branchenseite(b, [n for n,_,_ in namen]))
+    burl = f"{BASIS}/branchen.html"
+    karten = "".join(f'<a class="karte" href="/neukunden-fuer-{b["slug"]}.html" style="display:block;text-decoration:none;color:inherit">'
+                     f'<h3>{e(b["name"])}</h3><p>{e(b["lead"])}</p></a>' for b in BRANCHEN)
+    bld = json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":"Branchen","url":burl,
+      "hasPart":[{"@type":"WebPage","name":f"Neukunden für {b['name']}","url":f"{BASIS}/neukunden-fuer-{b['slug']}.html"} for b in BRANCHEN]},
+      ensure_ascii=False)
+    bbody = f"""
+<main>
+<section class="hero"><div class="wrap">
+  <span class="chip"><i></i>Branchen</span>
+  <h1>Für wen wir <em class="ak">arbeiten</em>.</h1>
+  <p class="lead">Die Mechanik ist überall gleich: Angebot, Anzeige, Formular, Nachfassen. Was sich unterscheidet, sind die Kunden, ihre Einwände und der richtige Zeitpunkt. So gehen wir in den einzelnen Branchen vor.</p>
+</div></section>
+<section class="band"><div class="wrap"><div class="raster raster-2">{karten}</div>
+<p class="lead" style="margin-top:30px">Deine Branche ist nicht dabei? Die meisten Betriebe mit klarem Angebot und festem Einzugsgebiet passen. Frag einfach im <a href="/#kontakt">Erstgespräch</a>.</p>
+</div></section>
+</main>"""
+    open(os.path.join(ROOT,"branchen.html"),"w",encoding="utf-8").write(
+        kopf("Branchen: Neukundengewinnung für Handwerk und Dienstleister | "+MARKE,
+             "Wie wir für Dachdecker, GaLaBau, SHK, Photovoltaik, Maler, Elektriker, Tischler, Fensterbauer, Praxen und Reinigungsfirmen neue Kunden gewinnen.",
+             burl, bld) + bbody + fuss())
+    print(f"{len(BRANCHEN)} Branchenseiten und branchen.html geschrieben")
+
+    eintraege = [(BASIS+"/","1.0"),(burl,"0.8"),(url,"0.8"),(BASIS+"/impressum.html","0.2"),(BASIS+"/datenschutz.html","0.2")]
+    eintraege += [(f"{BASIS}/neukunden-fuer-{b['slug']}.html","0.8") for b in BRANCHEN]
     eintraege += [(f"{BASIS}/{d}","0.7") for n,b,d in namen]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u,p in eintraege:
@@ -310,6 +444,7 @@ Sitemap: {BASIS}/sitemap.xml
     print("robots.txt geschrieben")
 
     staedte_liste = "\n".join(f"- [{n}]({BASIS}/{d}): Neukundengewinnung für Betriebe in {n}, {b}" for n,b,d in namen)
+    branchen_liste = "\n".join(f"- [{b['name']}]({BASIS}/neukunden-fuer-{b['slug']}.html): {b['lead']}" for b in BRANCHEN)
     kontakt = f"- Telefon: {TEL}\n" if TEL else ""
     kontakt += f"- E-Mail: {MAIL}\n" if MAIL else ""
     open(os.path.join(ROOT,"llms.txt"),"w",encoding="utf-8").write(
@@ -332,6 +467,10 @@ f"""# {MARKE}
 ## Seiten
 - [Startseite]({BASIS}/): Angebot, Ablauf und Kontakt
 - [Standorte]({BASIS}/standorte.html): alle Städte
+- [Branchen]({BASIS}/branchen.html): wie wir je Branche vorgehen
+
+## Branchen
+{branchen_liste}
 - [Impressum]({BASIS}/impressum.html)
 - [Datenschutzerklärung]({BASIS}/datenschutz.html)
 

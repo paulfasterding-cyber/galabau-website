@@ -19,6 +19,19 @@
 ## Seiten
 - [Startseite](https://neukundenallianz.de/): Angebot, Ablauf und Kontakt
 - [Standorte](https://neukundenallianz.de/standorte.html): alle Städte
+- [Branchen](https://neukundenallianz.de/branchen.html): wie wir je Branche vorgehen
+
+## Branchen
+- [Garten- und Landschaftsbau](https://neukundenallianz.de/neukunden-fuer-garten-und-landschaftsbau.html): Terrassen, Pflaster, Zäune, ganze Gärten: Aufträge mit fünfstelligen Summen, aber Anfragen, die oft nur nach einem Preis für Rasenmähen fragen. Wir bauen die Strecke, über die Gartenbesitzer kommen, die ein echtes Projekt haben.
+- [Dachdecker](https://neukundenallianz.de/neukunden-fuer-dachdecker.html): Eine Dachsanierung ist eine der größten Ausgaben, die ein Hausbesitzer hat. Entsprechend vorsichtig wird entschieden. Wir sorgen dafür, dass die Anfrage bei dir landet und nicht beim ersten Anbieter, der zurückruft.
+- [Sanitär und Heizung](https://neukundenallianz.de/neukunden-fuer-sanitaer-und-heizung.html): Badsanierung, Heizungstausch, Wärmepumpe: große Aufträge, viel Beratungsbedarf und Kunden, die vorher lange recherchieren. Wir bauen die Strecke, über die genau diese Projekte zu dir kommen.
+- [Photovoltaik](https://neukundenallianz.de/neukunden-fuer-photovoltaik.html): Im Solarmarkt wird viel geworben und viel versprochen. Hausbesitzer sind entsprechend skeptisch. Wir bauen eine Strecke, die Vertrauen aufbaut und Anfragen bringt, bei denen das Dach und das Budget wirklich passen.
+- [Maler und Lackierer](https://neukundenallianz.de/neukunden-fuer-maler.html): Wohnung streichen kann gefühlt jeder. Genau deshalb landen Malerbetriebe so schnell im Preiskampf. Wir bauen eine Strecke, über die Kunden kommen, die Qualität wollen und dafür bezahlen.
+- [Elektriker](https://neukundenallianz.de/neukunden-fuer-elektriker.html): Wallbox, Smart Home, Sanierung der Elektrik im Altbau: Elektrobetriebe haben gefragte Leistungen, aber die Anfragen kommen oft ungeplant und klein. Wir bauen die Strecke für die Aufträge, die du wirklich willst.
+- [Tischler und Schreiner](https://neukundenallianz.de/neukunden-fuer-tischler-und-schreiner.html): Maßanfertigung ist das Gegenteil von Möbelhaus. Das musst du nicht erklären, das muss man sehen. Wir bauen die Strecke, über die Kunden kommen, die bereit sind, für Einzelstücke zu bezahlen.
+- [Fenster und Türen](https://neukundenallianz.de/neukunden-fuer-fenster-und-tueren.html): Neue Fenster sind eine große, seltene Entscheidung. Die meisten Hausbesitzer machen das ein- oder zweimal im Leben. Wir sorgen dafür, dass du dann der Betrieb bist, der angefragt wird.
+- [Praxen und Therapeuten](https://neukundenallianz.de/neukunden-fuer-praxen-und-therapeuten.html): Praxen haben eine besondere Lage: Werbung für Heilberufe ist eingeschränkt, und gleichzeitig entscheidet die Sichtbarkeit im Stadtteil, wer angerufen wird. Wir bauen eine Strecke, die im Rahmen bleibt und trotzdem wirkt.
+- [Gebäudereinigung](https://neukundenallianz.de/neukunden-fuer-gebaeudereinigung.html): Unterhaltsreinigung ist planbarer Umsatz, Monat für Monat. Aber die Verträge sind umkämpft und werden oft über den Preis vergeben. Wir bauen eine Strecke, über die Gewerbekunden kommen, die Verlässlichkeit suchen.
 - [Impressum](https://neukundenallianz.de/impressum.html)
 - [Datenschutzerklärung](https://neukundenallianz.de/datenschutz.html)
 
@@ -104,4 +117,4 @@
 - [Moers](https://neukundenallianz.de/neukundengewinnung-moers.html): Neukundengewinnung für Betriebe in Moers, Nordrhein-Westfalen
 - [Cottbus](https://neukundenallianz.de/neukundengewinnung-cottbus.html): Neukundengewinnung für Betriebe in Cottbus, Brandenburg
 
-Stand: 2026-12-11
+Stand: 2026-12-23
