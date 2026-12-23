@@ -452,7 +452,7 @@ def main():
 </main>"""
     open(os.path.join(ROOT,"branchen.html"),"w",encoding="utf-8").write(
         kopf("Branchen: Neukundengewinnung für Handwerk und Dienstleister | "+MARKE,
-             "Wie wir für Dachdecker, GaLaBau, SHK, Photovoltaik, Maler, Elektriker, Tischler, Fensterbauer, Praxen und Reinigungsfirmen neue Kunden gewinnen.",
+             f"Wie wir für {len(BRANCHEN)} Branchen neue Kunden gewinnen: Handwerk wie Dachdecker, GaLaBau, SHK und Maler, dazu Praxen, Studios, Werkstätten und Makler.",
              burl, bld) + bbody + fuss())
     print(f"{len(BRANCHEN)} Branchenseiten und branchen.html geschrieben")
     for r in RATGEBER:

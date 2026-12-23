@@ -1,91 +1,527 @@
 [
-{
- "slug": "kunden-gewinnen-als-handwerker",
- "titel": "Kunden gewinnen als Handwerker: 7 Wege im ehrlichen Vergleich",
- "h1": "Kunden gewinnen als Handwerker: 7 Wege im ehrlichen Vergleich.",
- "besch": "Empfehlung, Google-Profil, Portale, Google Ads, Meta Ads, Website, Flyer: welcher Weg wofür taugt, was er kostet und wo die Haken liegen.",
- "einstieg": "Die meisten Handwerksbetriebe wachsen über Empfehlungen. Das ist gut, solange es läuft. Planbar ist es nicht. Wer seine Auslastung selbst steuern will, braucht mindestens einen zweiten Weg, über den Anfragen hereinkommen. Hier sind die sieben gängigsten, mit ihren Stärken und ihren Haken.",
- "abschnitte": [
-  ["1. Empfehlungen", ["Empfehlungen bringen die besten Kunden: Sie vertrauen dir schon, bevor sie anrufen, und fragen selten nach dem Preis. Das Problem ist, dass du sie kaum steuern kannst. Sie kommen, wenn sie kommen.", "Was hilft: Kunden nach einem gelungenen Auftrag aktiv fragen, ob sie dich weiterempfehlen oder eine Bewertung schreiben. Die meisten machen das gern, sie denken nur nicht von selbst daran."]],
-  ["2. Das Google-Unternehmensprofil", ["Wer nach einem Betrieb in der Nähe sucht, sieht zuerst die Karte mit den lokalen Einträgen. Ein vollständiges Profil mit echten Fotos, korrekten Öffnungszeiten und vielen Bewertungen ist deshalb der günstigste Weg zu mehr Anrufen. Es kostet nichts außer etwas Pflege.", "Der Haken: Du konkurrierst nur in deinem direkten Umkreis, und ohne Bewertungen bewegt sich wenig."]],
-  ["3. Handwerkerportale", ["Portale liefern schnell Anfragen, aber meistens gehen dieselben Anfragen an mehrere Betriebe gleichzeitig. Du zahlst für den Kontakt und landest trotzdem im Preisvergleich. Für den Einstieg oder zum Füllen von Lücken kann das funktionieren, als Hauptquelle selten."]],
-  ["4. Google Ads", ["Mit Suchanzeigen erscheinst du genau dann, wenn jemand nach deiner Leistung sucht. Die Nachfrage ist also schon da, du stellst dich nur in den Weg. Das ist stark, aber in vielen Gewerken teuer, weil viele Betriebe auf dieselben Suchbegriffe bieten.", "Entscheidend ist, dass die Anzeige auf eine Seite führt, die genau das einlöst, wonach gesucht wurde, und nicht auf die allgemeine Startseite."]],
-  ["5. Meta Ads (Facebook und Instagram)", ["Auf Facebook und Instagram sucht niemand nach einem Handwerker. Die Anzeige muss den Bedarf erst wecken, zum Beispiel mit einem Vorher-nachher-Bild oder einem klaren Anlass. Dafür erreichst du Leute, bevor sie bei Google drei Konkurrenten vergleichen.", "Mit Formularen direkt in der App sinkt die Hürde, sich zu melden, deutlich. Damit es keine Spaßanfragen werden, braucht das Formular ein paar Fragen, die vorsortieren."]],
-  ["6. Die eigene Website und SEO", ["Eine Website ist selten selbst der Grund, warum jemand anruft, aber oft der Grund, warum jemand nicht anruft. Sie muss am Handy schnell laden, sofort zeigen, was du machst und wo, und einen einfachen Weg zur Anfrage bieten.", "Suchmaschinenoptimierung wirkt langsam, über Monate. Als Ergänzung lohnt sie sich, als einzige Quelle braucht sie zu lange."]],
-  ["7. Flyer, Bauschilder, Fahrzeugbeschriftung", ["Klassische Werbung im Ort wirkt vor allem auf Bekanntheit. Ein Bauschild am laufenden Projekt ist oft die beste Werbung überhaupt, weil die Nachbarn das Ergebnis direkt sehen. Messbar ist das allerdings kaum."]],
-  ["Was davon passt zu dir?", ["Wenn du kurzfristig planbar mehr Anfragen brauchst, sind bezahlte Anzeigen der schnellste Hebel, ergänzt durch ein gepflegtes Google-Profil. Für langfristig gute Kunden bleiben Empfehlungen und Bewertungen unschlagbar. Am besten funktioniert eine Kombination, bei der alles auf dieselbe Strecke einzahlt: ein klares Angebot, ein einfacher Weg zur Anfrage und ein schneller Rückruf."]]
- ]
-},
-{
- "slug": "facebook-werbung-fuer-handwerker",
- "titel": "Facebook- und Instagram-Werbung für Handwerker: so funktioniert es",
- "h1": "Facebook- und Instagram-Werbung für Handwerker.",
- "besch": "Wie Meta Ads für Handwerksbetriebe funktionieren, wie du das Budget sinnvoll rechnest und warum die Anzeige selten das Problem ist.",
- "einstieg": "Viele Handwerker haben Facebook-Werbung schon einmal ausprobiert: Beitrag hervorheben, ein paar Euro, ein paar Likes, keine Aufträge. Daraus wird oft geschlossen, dass es in der eigenen Branche nicht funktioniert. Meistens lag es an etwas anderem.",
- "abschnitte": [
-  ["Warum Beitrag hervorheben selten funktioniert", ["Der Knopf zum Hervorheben optimiert auf Reichweite und Interaktion, nicht auf Anfragen. Du bekommst Likes von Leuten, die nie einen Auftrag vergeben würden. Für Anfragen braucht es eine Kampagne mit dem Ziel Leads oder Conversions, ein klares Einzugsgebiet und ein Formular."]],
-  ["Die Anzeige muss den Bedarf wecken", ["Auf Instagram und Facebook sucht niemand nach dir. Die ersten ein, zwei Sekunden entscheiden, ob jemand stehen bleibt. Was funktioniert, sind konkrete Bilder aus deinen eigenen Projekten, ein sichtbarer Vorher-nachher-Unterschied oder ein klarer Anlass, warum man sich jetzt darum kümmern sollte.", "Was selten funktioniert: Stockfotos, Logos und Sätze wie Ihr Partner für Qualität. Das sagen alle, also hört niemand hin."]],
-  ["Das Formular entscheidet über die Qualität", ["Meta bietet Formulare direkt in der App an. Die Hürde ist niedrig, das ist gut für die Menge und schlecht für die Qualität, wenn man nicht gegensteuert. Zwei bis vier Fragen, die zur Branche passen, trennen Interessenten von Neugierigen: Was genau ist das Vorhaben, wann soll es losgehen, ist die Person Eigentümer.", "Ein paar Anfragen weniger, dafür passende, sind fast immer das bessere Geschäft."]],
-  ["Wie du das Budget rechnest", ["Statt nach einem Pauschalbudget zu fragen, lohnt sich eine einfache Rechnung. Was ist ein typischer Auftrag bei dir wert? Wie viele von zehn Anfragen werden ungefähr zu einem Auftrag? Daraus ergibt sich, was eine Anfrage höchstens kosten darf, damit es sich rechnet.", "Ein Beispiel mit runden Zahlen: Wenn ein Auftrag 8.000 Euro Umsatz bringt und jede fünfte Anfrage zum Auftrag wird, sind 100 Euro pro Anfrage immer noch wirtschaftlich, wenn die Marge stimmt. In vielen Betrieben liegt die Schmerzgrenze deutlich höher, als gedacht wird."]],
-  ["Testen statt raten", ["Welche Anzeige in deinem Markt zieht, weiß vorher niemand. Deshalb laufen am Anfang mehrere Varianten gegeneinander, und das Budget wandert zu der, die Anfragen bringt. Das braucht ein paar Wochen, danach wird es deutlich effizienter."]],
-  ["Der unterschätzte Teil: der Rückruf", ["Die meisten Anfragen gehen nicht verloren, weil die Werbung schlecht war, sondern weil zu spät zurückgerufen wurde. Wer sich über eine Anzeige meldet, hat oft noch zwei andere Betriebe angefragt. Wer zuerst anruft und einen Termin anbietet, gewinnt sehr oft. Ein fester Ablauf fürs Nachfassen gehört deshalb zu jeder Kampagne dazu."]]
- ]
-},
-{
- "slug": "google-ads-oder-meta-ads",
- "titel": "Google Ads oder Meta Ads: was ist besser für lokale Betriebe?",
- "h1": "Google Ads oder Meta Ads: was ist besser für deinen Betrieb?",
- "besch": "Suchanzeigen bei Google oder Anzeigen auf Facebook und Instagram? Die Unterschiede, wofür sich welcher Kanal eignet und warum es oft beide braucht.",
- "einstieg": "Die Frage kommt in fast jedem Erstgespräch. Die ehrliche Antwort lautet: Die beiden Kanäle lösen unterschiedliche Aufgaben. Wer das versteht, verschwendet weniger Budget.",
- "abschnitte": [
-  ["Google Ads: Nachfrage, die schon da ist", ["Bei Google sucht jemand aktiv, oft mit einem konkreten Problem: Dach undicht, Heizung defekt, Terrasse bauen lassen. Du kaufst keine Aufmerksamkeit, du stellst dich in den Weg, kurz bevor entschieden wird. Die Kaufbereitschaft ist hoch.", "Der Nachteil: Du bist einer von mehreren, die gleichzeitig angezeigt werden, und die Klickpreise in begehrten Gewerken können hoch sein. Außerdem ist die Menge begrenzt, mehr Suchende als es gibt, kann auch das größte Budget nicht kaufen."]],
-  ["Meta Ads: Nachfrage, die erst entsteht", ["Auf Facebook und Instagram sucht niemand nach dir. Dafür erreichst du Menschen, die das Thema im Hinterkopf haben, aber noch keinen Anbieter vergleichen. Wer hier überzeugt, hat oft keinen Konkurrenten im Gespräch.", "Der Nachteil: Die Anzeige muss selbst Interesse wecken, und ohne gutes Formular kommen viele unpassende Anfragen."]],
-  ["Wann was passt", ["Google eignet sich besonders für dringende Leistungen und Notfälle, für Gewerke mit klaren Suchbegriffen und für Gewerbekunden, die gezielt suchen. Meta eignet sich besonders für Leistungen, die man sehen muss, für Projekte, die lange aufgeschoben werden, und für alles, wo Bilder überzeugen: Gärten, Bäder, Küchen, Fassaden.", "Für Personalsuche ist Meta fast immer der stärkere Kanal, weil Fachkräfte selten aktiv suchen."]],
-  ["Warum es oft beide braucht", ["Viele Menschen sehen eine Anzeige auf Instagram, denken eine Woche darüber nach und googeln dann. Wer in beiden Kanälen auftaucht, wird wiedererkannt. Entscheidend ist, dass beide auf dieselbe Strecke einzahlen: gleiches Angebot, gleiche Sprache, gleicher schneller Rückruf."]],
-  ["Unsere Empfehlung für den Start", ["Mit begrenztem Budget lieber einen Kanal richtig als zwei halb. Welcher es wird, hängt von deinem Gewerk ab. Im Erstgespräch schauen wir uns an, wie in deiner Region gesucht wird und welche Art Auftrag du willst, und entscheiden dann."]]
- ]
-},
-{
- "slug": "leads-kaufen-oder-selbst-generieren",
- "titel": "Leads kaufen oder selbst generieren? Portale gegen eigene Kampagne",
- "h1": "Leads kaufen oder selbst generieren?",
- "besch": "Anfragen von Portalen kaufen oder eine eigene Kampagne aufbauen: was beides kostet, wo die Haken liegen und für wen sich was lohnt.",
- "einstieg": "Gekaufte Anfragen sind bequem: Man zahlt pro Kontakt und muss sich um nichts kümmern. Trotzdem steigen viele Betriebe nach einiger Zeit wieder aus. Das liegt selten an der Menge, sondern an der Qualität und am Preiskampf.",
- "abschnitte": [
-  ["Wie gekaufte Leads funktionieren", ["Portale und Vermittler sammeln Anfragen über eigene Werbung und verkaufen sie an Betriebe weiter. Oft geht dieselbe Anfrage an mehrere Betriebe gleichzeitig. Wer am schnellsten anruft oder am günstigsten anbietet, gewinnt."]],
-  ["Die Vorteile", ["Kein Aufbau, kein eigenes Werbekonto, sofort Kontakte. Für einen Betrieb, der kurzfristig eine Lücke füllen will oder neue Leistungen testen möchte, kann das sinnvoll sein."]],
-  ["Die Haken", ["Du konkurrierst bei jeder Anfrage mit anderen Betrieben, also meistens über den Preis. Du baust keine eigene Marke auf, denn der Kunde hat beim Portal angefragt, nicht bei dir. Und wenn du aufhörst zu zahlen, ist alles weg, es bleibt nichts zurück.", "Dazu kommt, dass du kaum Einfluss darauf hast, wie die Anfrage zustande kam und was dem Kunden versprochen wurde."]],
-  ["Was eine eigene Kampagne anders macht", ["Bei einer eigenen Kampagne meldet sich der Kunde bei dir, unter deinem Namen, mit deinen Bildern und deinem Angebot. Die Anfrage gehört dir allein. Du bestimmst das Einzugsgebiet, die Fragen im Formular und den Ton.", "Der Preis dafür: Eine eigene Strecke braucht ein paar Wochen Aufbau und Testphase, bevor sie rund läuft. Danach sinken die Kosten pro Anfrage in der Regel, weil das Budget zu den Anzeigen wandert, die funktionieren."]],
-  ["Für wen sich was lohnt", ["Gekaufte Leads passen für Betriebe, die nur gelegentlich Lücken füllen wollen. Eine eigene Kampagne passt für Betriebe, die dauerhaft planbar wachsen wollen, ein klares Angebot haben und schnell zurückrufen können. Wenn du schon Leads kaufst, ist ein Vergleich über zwei, drei Monate meistens die ehrlichste Entscheidungsgrundlage."]]
- ]
-},
-{
- "slug": "anfragen-in-auftraege-verwandeln",
- "titel": "Warum Anfragen nicht zu Aufträgen werden, und wie du das änderst",
- "h1": "Warum Anfragen nicht zu Aufträgen werden.",
- "besch": "Zu langsamer Rückruf, kein Nachfassen, falsche Anfragen: die häufigsten Gründe, warum Anfragen versanden, und ein einfacher Ablauf dagegen.",
- "einstieg": "Viele Betriebe haben kein Problem mit zu wenig Anfragen, sondern mit Anfragen, die im Sand verlaufen. Bevor du mehr Geld in Werbung steckst, lohnt sich ein Blick darauf, was mit den Anfragen passiert, die du schon bekommst.",
- "abschnitte": [
-  ["Grund 1: Der Rückruf kommt zu spät", ["Wer eine Anfrage stellt, will in diesem Moment eine Antwort. Ein, zwei Tage später hat er oft schon mit einem anderen Betrieb gesprochen. Der einfachste Hebel ist deshalb, Anfragen am selben Tag zu beantworten, notfalls mit einer kurzen Nachricht und einem Terminvorschlag, wenn ein Telefonat gerade nicht geht."]],
-  ["Grund 2: Niemand fasst nach", ["Die wenigsten entscheiden beim ersten Kontakt. Wer nach dem Angebot nichts mehr hört, entscheidet sich irgendwann für den, der sich gemeldet hat. Ein fester Ablauf hilft: eine Nachfrage ein paar Tage nach dem Angebot, eine zweite nach etwa einer Woche, mit einer konkreten Frage statt eines allgemeinen Melden Sie sich gern."]],
-  ["Grund 3: Es kommen die Falschen", ["Wenn viele Anfragen nicht passen, liegt es meistens an der Anzeige oder am Formular. Eine Anzeige, die mit günstig wirbt, zieht Preisjäger an. Ein Formular ohne Fragen lässt jeden durch. Zwei, drei gezielte Fragen sortieren vor, ohne gute Kunden abzuschrecken."]],
-  ["Grund 4: Das Angebot klingt wie alle", ["Drei Anbieter, dreimal dasselbe Versprechen: Qualität, Zuverlässigkeit, faire Preise. Dann entscheidet nur der Preis. Ein Angebot, das einen konkreten Unterschied nennt, zum Beispiel einen festen Termin, einen Ansprechpartner für alles oder einen klaren Ablauf, gibt dem Kunden einen anderen Grund, sich für dich zu entscheiden."]],
-  ["Ein einfacher Ablauf, der sofort hilft", ["Jede Anfrage landet an einer Stelle, wo du sie sofort siehst. Rückmeldung am selben Tag. Termin oder Angebot innerhalb weniger Tage. Danach zwei feste Nachfass-Termine im Kalender. Und einmal im Monat ein Blick darauf, wie viele Anfragen zu Aufträgen geworden sind. Das klingt banal, aber genau daran scheitert es in den meisten Betrieben."]]
- ]
-},
-{
- "slug": "google-unternehmensprofil-optimieren",
- "titel": "Google-Unternehmensprofil optimieren: mehr Anrufe ohne Werbebudget",
- "h1": "Google-Unternehmensprofil optimieren.",
- "besch": "Wie lokale Betriebe ihr Google-Profil richtig pflegen: Name, Kategorien, Fotos, Bewertungen und die Fehler, die zu einer Sperrung führen können.",
- "einstieg": "Wer bei Google nach einem Betrieb in der Nähe sucht, sieht zuerst die Karte mit drei Einträgen. Wer dort steht, bekommt einen großen Teil der Anrufe. Das Google-Unternehmensprofil kostet nichts und ist trotzdem bei vielen Betrieben halb leer.",
- "abschnitte": [
-  ["Der Name: genau wie in echt", ["Der Name im Profil muss dem echten Firmennamen entsprechen, so wie er auf Schild, Rechnung und Website steht. Suchbegriffe oder Ortsnamen im Namen, etwa Malermeister Müller günstig Hannover, verstoßen gegen die Richtlinien von Google und können zur Sperrung des Profils führen. Kurzfristig mag das Ranking steigen, das Risiko ist es nicht wert."]],
-  ["Kategorien und Leistungen", ["Die Hauptkategorie sollte so genau wie möglich sein, also Dachdecker statt Bauunternehmen. Weitere Kategorien und die einzelnen Leistungen kannst du ergänzen. Sie helfen Google zu verstehen, wofür du angezeigt werden sollst."]],
-  ["Einzugsgebiet und Adresse", ["Betriebe, die zum Kunden fahren, können ihre Adresse ausblenden und stattdessen ein Einzugsgebiet angeben. Das ist sinnvoll, wenn der Firmensitz gleichzeitig die Privatwohnung ist."]],
-  ["Fotos aus echten Projekten", ["Profile mit aktuellen Fotos wirken vertrauenswürdiger. Am besten echte Bilder von fertigen Projekten, vom Team und vom Fahrzeug, regelmäßig ergänzt. Stockfotos erkennen Kunden sofort."]],
-  ["Bewertungen: der stärkste Hebel", ["Viele aktuelle Bewertungen sind für die lokale Sichtbarkeit und für die Entscheidung des Kunden entscheidend. Frag zufriedene Kunden direkt nach dem Auftrag, am besten mit einem kurzen Link per Nachricht. Gekaufte oder selbst geschriebene Bewertungen verstoßen gegen die Richtlinien und sind auch rechtlich heikel. Auf jede Bewertung zu antworten, auch auf kritische, zeigt, dass jemand zuhört."]],
-  ["Profil und Website zusammen denken", ["Das Profil sollte auf eine Seite verlinken, die schnell lädt und genau zeigt, was du machst und wo. Name, Adresse und Telefonnummer sollten überall gleich geschrieben sein, im Profil, auf der Website und in Branchenverzeichnissen."]]
- ]
-}
+ {
+  "slug": "kunden-gewinnen-als-handwerker",
+  "titel": "Kunden gewinnen als Handwerker: 7 Wege im ehrlichen Vergleich",
+  "h1": "Kunden gewinnen als Handwerker: 7 Wege im ehrlichen Vergleich.",
+  "besch": "Empfehlung, Google-Profil, Portale, Google Ads, Meta Ads, Website, Flyer: welcher Weg wofür taugt, was er kostet und wo die Haken liegen.",
+  "einstieg": "Die meisten Handwerksbetriebe wachsen über Empfehlungen. Das ist gut, solange es läuft. Planbar ist es nicht. Wer seine Auslastung selbst steuern will, braucht mindestens einen zweiten Weg, über den Anfragen hereinkommen. Hier sind die sieben gängigsten, mit ihren Stärken und ihren Haken.",
+  "abschnitte": [
+   [
+    "1. Empfehlungen",
+    [
+     "Empfehlungen bringen die besten Kunden: Sie vertrauen dir schon, bevor sie anrufen, und fragen selten nach dem Preis. Das Problem ist, dass du sie kaum steuern kannst. Sie kommen, wenn sie kommen.",
+     "Was hilft: Kunden nach einem gelungenen Auftrag aktiv fragen, ob sie dich weiterempfehlen oder eine Bewertung schreiben. Die meisten machen das gern, sie denken nur nicht von selbst daran."
+    ]
+   ],
+   [
+    "2. Das Google-Unternehmensprofil",
+    [
+     "Wer nach einem Betrieb in der Nähe sucht, sieht zuerst die Karte mit den lokalen Einträgen. Ein vollständiges Profil mit echten Fotos, korrekten Öffnungszeiten und vielen Bewertungen ist deshalb der günstigste Weg zu mehr Anrufen. Es kostet nichts außer etwas Pflege.",
+     "Der Haken: Du konkurrierst nur in deinem direkten Umkreis, und ohne Bewertungen bewegt sich wenig."
+    ]
+   ],
+   [
+    "3. Handwerkerportale",
+    [
+     "Portale liefern schnell Anfragen, aber meistens gehen dieselben Anfragen an mehrere Betriebe gleichzeitig. Du zahlst für den Kontakt und landest trotzdem im Preisvergleich. Für den Einstieg oder zum Füllen von Lücken kann das funktionieren, als Hauptquelle selten."
+    ]
+   ],
+   [
+    "4. Google Ads",
+    [
+     "Mit Suchanzeigen erscheinst du genau dann, wenn jemand nach deiner Leistung sucht. Die Nachfrage ist also schon da, du stellst dich nur in den Weg. Das ist stark, aber in vielen Gewerken teuer, weil viele Betriebe auf dieselben Suchbegriffe bieten.",
+     "Entscheidend ist, dass die Anzeige auf eine Seite führt, die genau das einlöst, wonach gesucht wurde, und nicht auf die allgemeine Startseite."
+    ]
+   ],
+   [
+    "5. Meta Ads (Facebook und Instagram)",
+    [
+     "Auf Facebook und Instagram sucht niemand nach einem Handwerker. Die Anzeige muss den Bedarf erst wecken, zum Beispiel mit einem Vorher-nachher-Bild oder einem klaren Anlass. Dafür erreichst du Leute, bevor sie bei Google drei Konkurrenten vergleichen.",
+     "Mit Formularen direkt in der App sinkt die Hürde, sich zu melden, deutlich. Damit es keine Spaßanfragen werden, braucht das Formular ein paar Fragen, die vorsortieren."
+    ]
+   ],
+   [
+    "6. Die eigene Website und SEO",
+    [
+     "Eine Website ist selten selbst der Grund, warum jemand anruft, aber oft der Grund, warum jemand nicht anruft. Sie muss am Handy schnell laden, sofort zeigen, was du machst und wo, und einen einfachen Weg zur Anfrage bieten.",
+     "Suchmaschinenoptimierung wirkt langsam, über Monate. Als Ergänzung lohnt sie sich, als einzige Quelle braucht sie zu lange."
+    ]
+   ],
+   [
+    "7. Flyer, Bauschilder, Fahrzeugbeschriftung",
+    [
+     "Klassische Werbung im Ort wirkt vor allem auf Bekanntheit. Ein Bauschild am laufenden Projekt ist oft die beste Werbung überhaupt, weil die Nachbarn das Ergebnis direkt sehen. Messbar ist das allerdings kaum."
+    ]
+   ],
+   [
+    "Was davon passt zu dir?",
+    [
+     "Wenn du kurzfristig planbar mehr Anfragen brauchst, sind bezahlte Anzeigen der schnellste Hebel, ergänzt durch ein gepflegtes Google-Profil. Für langfristig gute Kunden bleiben Empfehlungen und Bewertungen unschlagbar. Am besten funktioniert eine Kombination, bei der alles auf dieselbe Strecke einzahlt: ein klares Angebot, ein einfacher Weg zur Anfrage und ein schneller Rückruf."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "facebook-werbung-fuer-handwerker",
+  "titel": "Facebook- und Instagram-Werbung für Handwerker: so funktioniert es",
+  "h1": "Facebook- und Instagram-Werbung für Handwerker.",
+  "besch": "Wie Meta Ads für Handwerksbetriebe funktionieren, wie du das Budget sinnvoll rechnest und warum die Anzeige selten das Problem ist.",
+  "einstieg": "Viele Handwerker haben Facebook-Werbung schon einmal ausprobiert: Beitrag hervorheben, ein paar Euro, ein paar Likes, keine Aufträge. Daraus wird oft geschlossen, dass es in der eigenen Branche nicht funktioniert. Meistens lag es an etwas anderem.",
+  "abschnitte": [
+   [
+    "Warum Beitrag hervorheben selten funktioniert",
+    [
+     "Der Knopf zum Hervorheben optimiert auf Reichweite und Interaktion, nicht auf Anfragen. Du bekommst Likes von Leuten, die nie einen Auftrag vergeben würden. Für Anfragen braucht es eine Kampagne mit dem Ziel Leads oder Conversions, ein klares Einzugsgebiet und ein Formular."
+    ]
+   ],
+   [
+    "Die Anzeige muss den Bedarf wecken",
+    [
+     "Auf Instagram und Facebook sucht niemand nach dir. Die ersten ein, zwei Sekunden entscheiden, ob jemand stehen bleibt. Was funktioniert, sind konkrete Bilder aus deinen eigenen Projekten, ein sichtbarer Vorher-nachher-Unterschied oder ein klarer Anlass, warum man sich jetzt darum kümmern sollte.",
+     "Was selten funktioniert: Stockfotos, Logos und Sätze wie Ihr Partner für Qualität. Das sagen alle, also hört niemand hin."
+    ]
+   ],
+   [
+    "Das Formular entscheidet über die Qualität",
+    [
+     "Meta bietet Formulare direkt in der App an. Die Hürde ist niedrig, das ist gut für die Menge und schlecht für die Qualität, wenn man nicht gegensteuert. Zwei bis vier Fragen, die zur Branche passen, trennen Interessenten von Neugierigen: Was genau ist das Vorhaben, wann soll es losgehen, ist die Person Eigentümer.",
+     "Ein paar Anfragen weniger, dafür passende, sind fast immer das bessere Geschäft."
+    ]
+   ],
+   [
+    "Wie du das Budget rechnest",
+    [
+     "Statt nach einem Pauschalbudget zu fragen, lohnt sich eine einfache Rechnung. Was ist ein typischer Auftrag bei dir wert? Wie viele von zehn Anfragen werden ungefähr zu einem Auftrag? Daraus ergibt sich, was eine Anfrage höchstens kosten darf, damit es sich rechnet.",
+     "Ein Beispiel mit runden Zahlen: Wenn ein Auftrag 8.000 Euro Umsatz bringt und jede fünfte Anfrage zum Auftrag wird, sind 100 Euro pro Anfrage immer noch wirtschaftlich, wenn die Marge stimmt. In vielen Betrieben liegt die Schmerzgrenze deutlich höher, als gedacht wird."
+    ]
+   ],
+   [
+    "Testen statt raten",
+    [
+     "Welche Anzeige in deinem Markt zieht, weiß vorher niemand. Deshalb laufen am Anfang mehrere Varianten gegeneinander, und das Budget wandert zu der, die Anfragen bringt. Das braucht ein paar Wochen, danach wird es deutlich effizienter."
+    ]
+   ],
+   [
+    "Der unterschätzte Teil: der Rückruf",
+    [
+     "Die meisten Anfragen gehen nicht verloren, weil die Werbung schlecht war, sondern weil zu spät zurückgerufen wurde. Wer sich über eine Anzeige meldet, hat oft noch zwei andere Betriebe angefragt. Wer zuerst anruft und einen Termin anbietet, gewinnt sehr oft. Ein fester Ablauf fürs Nachfassen gehört deshalb zu jeder Kampagne dazu."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "google-ads-oder-meta-ads",
+  "titel": "Google Ads oder Meta Ads: was ist besser für lokale Betriebe?",
+  "h1": "Google Ads oder Meta Ads: was ist besser für deinen Betrieb?",
+  "besch": "Suchanzeigen bei Google oder Anzeigen auf Facebook und Instagram? Die Unterschiede, wofür sich welcher Kanal eignet und warum es oft beide braucht.",
+  "einstieg": "Die Frage kommt in fast jedem Erstgespräch. Die ehrliche Antwort lautet: Die beiden Kanäle lösen unterschiedliche Aufgaben. Wer das versteht, verschwendet weniger Budget.",
+  "abschnitte": [
+   [
+    "Google Ads: Nachfrage, die schon da ist",
+    [
+     "Bei Google sucht jemand aktiv, oft mit einem konkreten Problem: Dach undicht, Heizung defekt, Terrasse bauen lassen. Du kaufst keine Aufmerksamkeit, du stellst dich in den Weg, kurz bevor entschieden wird. Die Kaufbereitschaft ist hoch.",
+     "Der Nachteil: Du bist einer von mehreren, die gleichzeitig angezeigt werden, und die Klickpreise in begehrten Gewerken können hoch sein. Außerdem ist die Menge begrenzt, mehr Suchende als es gibt, kann auch das größte Budget nicht kaufen."
+    ]
+   ],
+   [
+    "Meta Ads: Nachfrage, die erst entsteht",
+    [
+     "Auf Facebook und Instagram sucht niemand nach dir. Dafür erreichst du Menschen, die das Thema im Hinterkopf haben, aber noch keinen Anbieter vergleichen. Wer hier überzeugt, hat oft keinen Konkurrenten im Gespräch.",
+     "Der Nachteil: Die Anzeige muss selbst Interesse wecken, und ohne gutes Formular kommen viele unpassende Anfragen."
+    ]
+   ],
+   [
+    "Wann was passt",
+    [
+     "Google eignet sich besonders für dringende Leistungen und Notfälle, für Gewerke mit klaren Suchbegriffen und für Gewerbekunden, die gezielt suchen. Meta eignet sich besonders für Leistungen, die man sehen muss, für Projekte, die lange aufgeschoben werden, und für alles, wo Bilder überzeugen: Gärten, Bäder, Küchen, Fassaden.",
+     "Für Personalsuche ist Meta fast immer der stärkere Kanal, weil Fachkräfte selten aktiv suchen."
+    ]
+   ],
+   [
+    "Warum es oft beide braucht",
+    [
+     "Viele Menschen sehen eine Anzeige auf Instagram, denken eine Woche darüber nach und googeln dann. Wer in beiden Kanälen auftaucht, wird wiedererkannt. Entscheidend ist, dass beide auf dieselbe Strecke einzahlen: gleiches Angebot, gleiche Sprache, gleicher schneller Rückruf."
+    ]
+   ],
+   [
+    "Unsere Empfehlung für den Start",
+    [
+     "Mit begrenztem Budget lieber einen Kanal richtig als zwei halb. Welcher es wird, hängt von deinem Gewerk ab. Im Erstgespräch schauen wir uns an, wie in deiner Region gesucht wird und welche Art Auftrag du willst, und entscheiden dann."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "leads-kaufen-oder-selbst-generieren",
+  "titel": "Leads kaufen oder selbst generieren? Portale gegen eigene Kampagne",
+  "h1": "Leads kaufen oder selbst generieren?",
+  "besch": "Anfragen von Portalen kaufen oder eine eigene Kampagne aufbauen: was beides kostet, wo die Haken liegen und für wen sich was lohnt.",
+  "einstieg": "Gekaufte Anfragen sind bequem: Man zahlt pro Kontakt und muss sich um nichts kümmern. Trotzdem steigen viele Betriebe nach einiger Zeit wieder aus. Das liegt selten an der Menge, sondern an der Qualität und am Preiskampf.",
+  "abschnitte": [
+   [
+    "Wie gekaufte Leads funktionieren",
+    [
+     "Portale und Vermittler sammeln Anfragen über eigene Werbung und verkaufen sie an Betriebe weiter. Oft geht dieselbe Anfrage an mehrere Betriebe gleichzeitig. Wer am schnellsten anruft oder am günstigsten anbietet, gewinnt."
+    ]
+   ],
+   [
+    "Die Vorteile",
+    [
+     "Kein Aufbau, kein eigenes Werbekonto, sofort Kontakte. Für einen Betrieb, der kurzfristig eine Lücke füllen will oder neue Leistungen testen möchte, kann das sinnvoll sein."
+    ]
+   ],
+   [
+    "Die Haken",
+    [
+     "Du konkurrierst bei jeder Anfrage mit anderen Betrieben, also meistens über den Preis. Du baust keine eigene Marke auf, denn der Kunde hat beim Portal angefragt, nicht bei dir. Und wenn du aufhörst zu zahlen, ist alles weg, es bleibt nichts zurück.",
+     "Dazu kommt, dass du kaum Einfluss darauf hast, wie die Anfrage zustande kam und was dem Kunden versprochen wurde."
+    ]
+   ],
+   [
+    "Was eine eigene Kampagne anders macht",
+    [
+     "Bei einer eigenen Kampagne meldet sich der Kunde bei dir, unter deinem Namen, mit deinen Bildern und deinem Angebot. Die Anfrage gehört dir allein. Du bestimmst das Einzugsgebiet, die Fragen im Formular und den Ton.",
+     "Der Preis dafür: Eine eigene Strecke braucht ein paar Wochen Aufbau und Testphase, bevor sie rund läuft. Danach sinken die Kosten pro Anfrage in der Regel, weil das Budget zu den Anzeigen wandert, die funktionieren."
+    ]
+   ],
+   [
+    "Für wen sich was lohnt",
+    [
+     "Gekaufte Leads passen für Betriebe, die nur gelegentlich Lücken füllen wollen. Eine eigene Kampagne passt für Betriebe, die dauerhaft planbar wachsen wollen, ein klares Angebot haben und schnell zurückrufen können. Wenn du schon Leads kaufst, ist ein Vergleich über zwei, drei Monate meistens die ehrlichste Entscheidungsgrundlage."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "anfragen-in-auftraege-verwandeln",
+  "titel": "Warum Anfragen nicht zu Aufträgen werden, und wie du das änderst",
+  "h1": "Warum Anfragen nicht zu Aufträgen werden.",
+  "besch": "Zu langsamer Rückruf, kein Nachfassen, falsche Anfragen: die häufigsten Gründe, warum Anfragen versanden, und ein einfacher Ablauf dagegen.",
+  "einstieg": "Viele Betriebe haben kein Problem mit zu wenig Anfragen, sondern mit Anfragen, die im Sand verlaufen. Bevor du mehr Geld in Werbung steckst, lohnt sich ein Blick darauf, was mit den Anfragen passiert, die du schon bekommst.",
+  "abschnitte": [
+   [
+    "Grund 1: Der Rückruf kommt zu spät",
+    [
+     "Wer eine Anfrage stellt, will in diesem Moment eine Antwort. Ein, zwei Tage später hat er oft schon mit einem anderen Betrieb gesprochen. Der einfachste Hebel ist deshalb, Anfragen am selben Tag zu beantworten, notfalls mit einer kurzen Nachricht und einem Terminvorschlag, wenn ein Telefonat gerade nicht geht."
+    ]
+   ],
+   [
+    "Grund 2: Niemand fasst nach",
+    [
+     "Die wenigsten entscheiden beim ersten Kontakt. Wer nach dem Angebot nichts mehr hört, entscheidet sich irgendwann für den, der sich gemeldet hat. Ein fester Ablauf hilft: eine Nachfrage ein paar Tage nach dem Angebot, eine zweite nach etwa einer Woche, mit einer konkreten Frage statt eines allgemeinen Melden Sie sich gern."
+    ]
+   ],
+   [
+    "Grund 3: Es kommen die Falschen",
+    [
+     "Wenn viele Anfragen nicht passen, liegt es meistens an der Anzeige oder am Formular. Eine Anzeige, die mit günstig wirbt, zieht Preisjäger an. Ein Formular ohne Fragen lässt jeden durch. Zwei, drei gezielte Fragen sortieren vor, ohne gute Kunden abzuschrecken."
+    ]
+   ],
+   [
+    "Grund 4: Das Angebot klingt wie alle",
+    [
+     "Drei Anbieter, dreimal dasselbe Versprechen: Qualität, Zuverlässigkeit, faire Preise. Dann entscheidet nur der Preis. Ein Angebot, das einen konkreten Unterschied nennt, zum Beispiel einen festen Termin, einen Ansprechpartner für alles oder einen klaren Ablauf, gibt dem Kunden einen anderen Grund, sich für dich zu entscheiden."
+    ]
+   ],
+   [
+    "Ein einfacher Ablauf, der sofort hilft",
+    [
+     "Jede Anfrage landet an einer Stelle, wo du sie sofort siehst. Rückmeldung am selben Tag. Termin oder Angebot innerhalb weniger Tage. Danach zwei feste Nachfass-Termine im Kalender. Und einmal im Monat ein Blick darauf, wie viele Anfragen zu Aufträgen geworden sind. Das klingt banal, aber genau daran scheitert es in den meisten Betrieben."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "google-unternehmensprofil-optimieren",
+  "titel": "Google-Unternehmensprofil optimieren: mehr Anrufe ohne Werbebudget",
+  "h1": "Google-Unternehmensprofil optimieren.",
+  "besch": "Wie lokale Betriebe ihr Google-Profil richtig pflegen: Name, Kategorien, Fotos, Bewertungen und die Fehler, die zu einer Sperrung führen können.",
+  "einstieg": "Wer bei Google nach einem Betrieb in der Nähe sucht, sieht zuerst die Karte mit drei Einträgen. Wer dort steht, bekommt einen großen Teil der Anrufe. Das Google-Unternehmensprofil kostet nichts und ist trotzdem bei vielen Betrieben halb leer.",
+  "abschnitte": [
+   [
+    "Der Name: genau wie in echt",
+    [
+     "Der Name im Profil muss dem echten Firmennamen entsprechen, so wie er auf Schild, Rechnung und Website steht. Suchbegriffe oder Ortsnamen im Namen, etwa Malermeister Müller günstig Hannover, verstoßen gegen die Richtlinien von Google und können zur Sperrung des Profils führen. Kurzfristig mag das Ranking steigen, das Risiko ist es nicht wert."
+    ]
+   ],
+   [
+    "Kategorien und Leistungen",
+    [
+     "Die Hauptkategorie sollte so genau wie möglich sein, also Dachdecker statt Bauunternehmen. Weitere Kategorien und die einzelnen Leistungen kannst du ergänzen. Sie helfen Google zu verstehen, wofür du angezeigt werden sollst."
+    ]
+   ],
+   [
+    "Einzugsgebiet und Adresse",
+    [
+     "Betriebe, die zum Kunden fahren, können ihre Adresse ausblenden und stattdessen ein Einzugsgebiet angeben. Das ist sinnvoll, wenn der Firmensitz gleichzeitig die Privatwohnung ist."
+    ]
+   ],
+   [
+    "Fotos aus echten Projekten",
+    [
+     "Profile mit aktuellen Fotos wirken vertrauenswürdiger. Am besten echte Bilder von fertigen Projekten, vom Team und vom Fahrzeug, regelmäßig ergänzt. Stockfotos erkennen Kunden sofort."
+    ]
+   ],
+   [
+    "Bewertungen: der stärkste Hebel",
+    [
+     "Viele aktuelle Bewertungen sind für die lokale Sichtbarkeit und für die Entscheidung des Kunden entscheidend. Frag zufriedene Kunden direkt nach dem Auftrag, am besten mit einem kurzen Link per Nachricht. Gekaufte oder selbst geschriebene Bewertungen verstoßen gegen die Richtlinien und sind auch rechtlich heikel. Auf jede Bewertung zu antworten, auch auf kritische, zeigt, dass jemand zuhört."
+    ]
+   ],
+   [
+    "Profil und Website zusammen denken",
+    [
+     "Das Profil sollte auf eine Seite verlinken, die schnell lädt und genau zeigt, was du machst und wo. Name, Adresse und Telefonnummer sollten überall gleich geschrieben sein, im Profil, auf der Website und in Branchenverzeichnissen."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "was-kostet-eine-anfrage",
+  "titel": "Was darf eine Anfrage kosten? So rechnest du dein Werbebudget",
+  "h1": "Was darf eine Kundenanfrage kosten?",
+  "besch": "Eine einfache Rechnung mit Auftragswert, Abschlussquote und Marge, mit der du siehst, ob sich Werbung für deinen Betrieb lohnt.",
+  "einstieg": "Die häufigste Frage zu Werbung lautet: Was kostet das? Die bessere Frage ist: Was darf es kosten, damit es sich rechnet? Die Antwort steckt in drei Zahlen, die jeder Betrieb ungefähr kennt.",
+  "abschnitte": [
+   [
+    "Zahl 1: Was ist ein typischer Auftrag wert?",
+    [
+     "Nimm nicht den größten Auftrag des Jahres, sondern einen typischen. Wenn du verschiedene Leistungen hast, rechne für die, die du über Werbung gewinnen willst."
+    ]
+   ],
+   [
+    "Zahl 2: Wie viele Anfragen werden zu einem Auftrag?",
+    [
+     "Von zehn Anfragen, die bei dir ankommen, wie viele werden ungefähr zu einem Auftrag? Wenn du es nicht weißt, schätze vorsichtig. Diese Zahl hängt stark davon ab, wie schnell du zurückrufst und wie gut die Anfragen vorsortiert sind."
+    ]
+   ],
+   [
+    "Zahl 3: Was bleibt vom Auftrag übrig?",
+    [
+     "Nicht der Umsatz zählt, sondern der Rohertrag nach Material und Lohn. Von diesem Betrag muss die Werbung bezahlt werden."
+    ]
+   ],
+   [
+    "Die Rechnung",
+    [
+     "Rohertrag pro Auftrag geteilt durch die Zahl der Anfragen, die du für einen Auftrag brauchst, ergibt die Obergrenze, die eine Anfrage kosten darf, bevor du draufzahlst.",
+     "Ein Beispiel mit runden Zahlen: Ein Auftrag bringt 3.000 Euro Rohertrag, jede vierte Anfrage wird zum Auftrag. Dann darf eine Anfrage bis zu 750 Euro kosten, bevor sich die Werbung nicht mehr rechnet. In der Praxis wird man deutlich darunter bleiben wollen, aber die Zahl zeigt, wie viel Spielraum es oft gibt."
+    ]
+   ],
+   [
+    "Was das für dein Budget heißt",
+    [
+     "Mit dieser Obergrenze kannst du jede Kampagne bewerten. Liegen die Kosten pro Anfrage darunter, verdienst du mit jeder Anfrage. Liegen sie darüber, muss entweder die Anzeige besser werden, das Formular schärfer sortieren oder der Rückruf schneller werden.",
+     "Und: Wiederkehrende Kunden und Empfehlungen aus einem Auftrag sind in dieser Rechnung noch gar nicht enthalten."
+    ]
+   ],
+   [
+    "Der Hebel, den viele übersehen",
+    [
+     "Wer die Abschlussquote verbessert, senkt die Kosten pro Auftrag, ohne einen Euro mehr für Werbung auszugeben. Aus jeder vierten wird jede dritte Anfrage zum Auftrag, und schon ist die Werbung ein Drittel günstiger pro Auftrag. Deshalb beginnt gute Neukundengewinnung beim Rückruf, nicht bei der Anzeige."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "angebot-das-sich-abhebt",
+  "titel": "Dein Angebot klingt wie alle? So hebst du dich als Betrieb ab",
+  "h1": "Dein Angebot klingt wie alle anderen?",
+  "besch": "Qualität, Zuverlässigkeit, faire Preise sagen alle. Wie du ein Angebot formulierst, das einen echten Grund liefert, dich zu wählen.",
+  "einstieg": "Schau dir die Websites von drei Betrieben in deiner Branche an. Wahrscheinlich steht überall dasselbe: Qualität, Erfahrung, Zuverlässigkeit, faire Preise. Wenn alle dasselbe versprechen, entscheidet der Kunde über das Einzige, was sich unterscheidet, den Preis.",
+  "abschnitte": [
+   [
+    "Warum Floskeln nicht wirken",
+    [
+     "Qualität ist kein Unterscheidungsmerkmal, sondern eine Erwartung. Niemand sucht einen Betrieb, der schlechte Arbeit macht. Ein Satz, den jeder Wettbewerber auch sagen könnte, hilft dem Kunden nicht bei der Entscheidung."
+    ]
+   ],
+   [
+    "Was ein gutes Angebot enthält",
+    [
+     "Ein gutes Angebot beantwortet drei Fragen in einem Satz: Was genau bekomme ich? Warum bei dir? Warum jetzt? Zum Beispiel: Terrasse in drei Wochen fertig, zum Festpreis, mit einem Ansprechpartner von der Planung bis zur Abnahme."
+    ]
+   ],
+   [
+    "Woher der Unterschied kommt",
+    [
+     "Oft hast du ihn schon und sprichst ihn nur nicht aus. Ein fester Termin, den du einhältst. Ein Ansprechpartner statt wechselnder Kolonnen. Ein Festpreis statt offener Abrechnung. Saubere Baustelle, Entsorgung inklusive. Frag dich, worüber sich Kunden bei anderen Betrieben ärgern, und mach genau das anders und sichtbar."
+    ]
+   ],
+   [
+    "Ein Anlass für jetzt",
+    [
+     "Viele Projekte werden jahrelang aufgeschoben. Ein guter Anlass holt sie nach vorn: freie Termine vor der Saison, ein Alter, ab dem sich ein Austausch lohnt, ein Problem, das schlimmer wird. Ein künstlicher Zeitdruck dagegen wirkt billig und kostet Vertrauen."
+    ]
+   ],
+   [
+    "Teste es an echten Kunden",
+    [
+     "Ob ein Angebot funktioniert, zeigt sich in der Anzeige. Zwei, drei Varianten gegeneinander laufen zu lassen, sagt dir nach ein paar Wochen mehr als jede Diskussion. Was Anfragen bringt, bleibt, was nicht trägt, fliegt raus."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "lead-formular-fragen",
+  "titel": "Das richtige Anfrageformular: welche Fragen vorsortieren",
+  "h1": "Das richtige Anfrageformular für deinen Betrieb.",
+  "besch": "Wie viele Fragen ein Anfrageformular haben sollte, welche wirklich vorsortieren und wie du Spaßanfragen vermeidest, ohne gute Kunden abzuschrecken.",
+  "einstieg": "Ein Formular hat zwei Aufgaben, die sich widersprechen: Es soll so einfach sein, dass jeder es ausfüllt, und so genau, dass du vor dem Rückruf weißt, ob es sich lohnt. Die Kunst liegt in wenigen, gut gewählten Fragen.",
+  "abschnitte": [
+   [
+    "Wie viele Fragen?",
+    [
+     "Als Faustregel: so wenige wie möglich, so viele wie nötig. Neben Name und Kontakt reichen meistens zwei bis vier Fragen. Jede weitere Frage kostet Anfragen, bringt aber bessere."
+    ]
+   ],
+   [
+    "Die Fragen, die am meisten sortieren",
+    [
+     "Was genau ist das Vorhaben? Damit trennst du große Projekte von Kleinaufträgen. Wann soll es losgehen? Damit trennst du Entschlossene von Träumern. Bist du Eigentümer? In vielen Gewerken entscheidend. Gibt es ein Budget? Heikel, aber in teuren Gewerken sehr wirksam, wenn die Antwortmöglichkeiten freundlich formuliert sind."
+    ]
+   ],
+   [
+    "Auswahl statt Freitext",
+    [
+     "Fragen mit vorgegebenen Antworten werden am Handy viel häufiger beantwortet als offene Textfelder. Ein optionales Feld für Anmerkungen am Ende reicht für alles andere."
+    ]
+   ],
+   [
+    "Formular in der App oder auf der Website?",
+    [
+     "Formulare direkt in Facebook und Instagram haben die niedrigste Hürde, weil Name und Kontaktdaten schon ausgefüllt sind. Dafür kommen auch mehr unüberlegte Anfragen. Ein Formular auf einer eigenen Seite bringt weniger, aber oft bessere Anfragen. Was besser passt, hängt von Branche und Kapazität ab."
+    ]
+   ],
+   [
+    "Was nach dem Absenden passiert",
+    [
+     "Das Formular ist nur der Anfang. Die Anfrage muss sofort bei dir ankommen, aufs Handy oder ins Postfach, mit allen Antworten. Und der Kunde sollte direkt sehen, was als Nächstes passiert, zum Beispiel: Wir melden uns heute noch telefonisch. Das senkt die Wahrscheinlichkeit, dass er inzwischen woanders anfragt."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "mitarbeiter-gewinnen-im-handwerk",
+  "titel": "Mitarbeiter gewinnen im Handwerk: warum Social Media besser wirkt als Jobbörsen",
+  "h1": "Mitarbeiter gewinnen im Handwerk.",
+  "besch": "Warum Fachkräfte selten auf Jobbörsen suchen, wie Stellenanzeigen auf Facebook und Instagram funktionieren und was eine gute Anzeige zeigt.",
+  "einstieg": "In vielen Betrieben ist nicht die Auftragslage das Problem, sondern die Leute, die die Aufträge abarbeiten. Gute Fachkräfte haben einen Job und suchen nicht aktiv. Auf Jobbörsen sind sie deshalb kaum zu finden.",
+  "abschnitte": [
+   [
+    "Wo Fachkräfte wirklich sind",
+    [
+     "Ein Geselle, der mit seinem Chef unzufrieden ist, liest keine Stellenportale. Aber er scrollt abends durch Instagram und Facebook. Dort kannst du ihn erreichen, auch wenn er gar nicht sucht."
+    ]
+   ],
+   [
+    "Was eine gute Stellenanzeige zeigt",
+    [
+     "Echte Bilder und Videos aus dem Betrieb, keine Stockfotos. Das Team, die Fahrzeuge, die Baustellen. Und konkrete Fakten statt Floskeln: Arbeitszeiten, ob es Wochenendarbeit gibt, welches Werkzeug, wie die Einarbeitung läuft. Wenn du gut zahlst, sag es."
+    ]
+   ],
+   [
+    "Die Bewerbung muss einfach sein",
+    [
+     "Niemand schreibt nach Feierabend ein Anschreiben am Handy. Ein kurzes Formular mit wenigen Fragen, Name und Telefonnummer reicht für den ersten Kontakt. Den Rest klärst du im Gespräch."
+    ]
+   ],
+   [
+    "Schnell sein",
+    [
+     "Wer sich meldet, hat oft gerade einen schlechten Tag im alten Job hinter sich. Ein Anruf am selben oder nächsten Tag macht den Unterschied. Eine Woche später ist der Ärger verflogen."
+    ]
+   ],
+   [
+    "Was realistisch ist",
+    [
+     "Eine Kampagne ersetzt keinen guten Arbeitsplatz. Sie sorgt dafür, dass die richtigen Leute davon erfahren. Wie viele Bewerbungen kommen, hängt von Region, Beruf und Angebot ab, das kann vorher niemand seriös versprechen."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "google-bewertungen-bekommen",
+  "titel": "Mehr Google-Bewertungen bekommen: so fragst du Kunden richtig",
+  "h1": "Mehr Google-Bewertungen bekommen.",
+  "besch": "Wann und wie du Kunden nach einer Bewertung fragst, wie du auf Kritik antwortest und was Google verbietet.",
+  "einstieg": "Bewertungen sind für lokale Betriebe einer der wichtigsten Faktoren: für die Sichtbarkeit bei Google und für die Entscheidung des Kunden. Trotzdem haben viele gute Betriebe nur eine Handvoll. Der Grund ist fast immer derselbe: Sie fragen nicht.",
+  "abschnitte": [
+   [
+    "Der richtige Zeitpunkt",
+    [
+     "Direkt nach dem Auftrag, wenn der Kunde zufrieden ist und das Ergebnis vor sich sieht. Eine Woche später ist der Moment vorbei. Am besten fragst du persönlich und schickst den Link direkt hinterher."
+    ]
+   ],
+   [
+    "Der Link macht es einfach",
+    [
+     "Im Google-Unternehmensprofil findest du einen Link, der direkt zum Bewertungsfenster führt. Per Nachricht verschickt, dauert die Bewertung für den Kunden eine Minute. Ohne Link muss er dich erst suchen, und das macht kaum jemand."
+    ]
+   ],
+   [
+    "Was verboten ist",
+    [
+     "Gekaufte Bewertungen, Bewertungen von dir selbst oder Mitarbeitern und Gegenleistungen für positive Bewertungen verstoßen gegen die Google-Richtlinien und können rechtliche Folgen haben. Nur zufriedene Kunden gezielt anzusprechen und andere fernzuhalten, ist laut Google ebenfalls nicht erlaubt. Frag einfach alle."
+    ]
+   ],
+   [
+    "Auf Bewertungen antworten",
+    [
+     "Antworte auf jede Bewertung, kurz und persönlich. Bei Kritik: sachlich bleiben, nicht rechtfertigen, ein Gesprächsangebot machen. Mitlesende Interessenten achten mehr auf deine Antwort als auf die Kritik selbst."
+    ]
+   ],
+   [
+    "Ein fester Ablauf",
+    [
+     "Mach die Frage nach der Bewertung zu einem festen Schritt bei jeder Abnahme. Wer das ein halbes Jahr konsequent macht, hat meistens mehr Bewertungen als alle Wettbewerber im Umkreis."
+    ]
+   ]
+  ]
+ },
+ {
+  "slug": "website-fuer-handwerker",
+  "titel": "Website für Handwerker: was sie wirklich können muss",
+  "h1": "Was eine Handwerker-Website wirklich können muss.",
+  "besch": "Schnell am Handy, klar in der Aussage, einfach zur Anfrage: die wichtigsten Punkte für eine Website, die Anfragen bringt statt nur gut auszusehen.",
+  "einstieg": "Eine Website ist selten der Grund, warum jemand anruft. Aber sie ist oft der Grund, warum jemand nicht anruft. Wer über eine Anzeige oder Empfehlung kommt, schaut kurz drauf und entscheidet in Sekunden, ob er sich meldet.",
+  "abschnitte": [
+   [
+    "Schnell am Handy",
+    [
+     "Die meisten Besucher kommen über das Handy. Wenn die Seite lange lädt oder am Handy schlecht bedienbar ist, sind sie weg. Große, unkomprimierte Bilder und unnötige Effekte sind die häufigsten Bremsen."
+    ]
+   ],
+   [
+    "In drei Sekunden klar",
+    [
+     "Was machst du, wo, und für wen? Das muss oben auf der Seite stehen, ohne Scrollen. Ein Slogan wie Ihr Partner für Qualität beantwortet keine dieser Fragen."
+    ]
+   ],
+   [
+    "Echte Bilder",
+    [
+     "Fotos von echten Projekten, vom Team und vom Betrieb schaffen Vertrauen. Stockfotos erkennen Besucher sofort, und sie sagen nichts über dich."
+    ]
+   ],
+   [
+    "Ein einfacher Weg zur Anfrage",
+    [
+     "Telefonnummer zum Antippen, ein kurzes Formular, und beides an mehreren Stellen der Seite. Wer sich überzeugt hat, darf nicht suchen müssen, wie er dich erreicht."
+    ]
+   ],
+   [
+    "Für Google lesbar",
+    [
+     "Damit Google versteht, was du anbietest und wo, braucht jede wichtige Leistung eine eigene Seite mit echtem Inhalt, einen klaren Titel und eine kurze Beschreibung. Massenhaft gleiche Seiten mit ausgetauschtem Ortsnamen schaden eher, als sie nützen."
+    ]
+   ],
+   [
+    "Rechtlich sauber",
+    [
+     "Impressum, Datenschutzerklärung und ein korrekter Umgang mit Cookies und eingebundenen Diensten gehören dazu. Das ist kein Marketing-Thema, aber ein fehlendes Impressum kostet Vertrauen und kann abgemahnt werden."
+    ]
+   ]
+  ]
+ }
 ]
