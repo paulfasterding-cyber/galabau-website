@@ -134,6 +134,13 @@ details.fq .fq-inhalt{ animation:fq-auf .45s var(--e) both }
 .stimmen-spur{ will-change:transform }
 .stimmen-spur .foto-lino, .stimmen-spur .foto-bergunde{ filter:none !important }
 .portal-kipp{ backface-visibility:hidden }
+
+/* ===== Runde 4: keine Hintergrund-Weichzeichner mehr (bremsten das Scrollen massiv) ===== */
+*, *::before, *::after{ -webkit-backdrop-filter:none !important; backdrop-filter:none !important }
+header::before{ background:rgba(251,247,245,.96) !important }
+.nav{ background:rgba(255,255,255,.97) !important }
+.ck-symbol{ background:#FFFFFF !important }
+.ck-schatten, .fall-schatten{ background:rgba(17,17,17,.45) !important }
 </style>
 <style>
 :root{
