@@ -20,6 +20,15 @@
 - [Startseite](https://neukundenallianz.de/): Angebot, Ablauf und Kontakt
 - [Standorte](https://neukundenallianz.de/standorte.html): alle Städte
 - [Branchen](https://neukundenallianz.de/branchen.html): wie wir je Branche vorgehen
+- [Ratgeber](https://neukundenallianz.de/ratgeber.html): Artikel zur Neukundengewinnung
+
+## Ratgeber
+- [Kunden gewinnen als Handwerker: 7 Wege im ehrlichen Vergleich](https://neukundenallianz.de/ratgeber-kunden-gewinnen-als-handwerker.html): Empfehlung, Google-Profil, Portale, Google Ads, Meta Ads, Website, Flyer: welcher Weg wofür taugt, was er kostet und wo die Haken liegen.
+- [Facebook- und Instagram-Werbung für Handwerker: so funktioniert es](https://neukundenallianz.de/ratgeber-facebook-werbung-fuer-handwerker.html): Wie Meta Ads für Handwerksbetriebe funktionieren, wie du das Budget sinnvoll rechnest und warum die Anzeige selten das Problem ist.
+- [Google Ads oder Meta Ads: was ist besser für lokale Betriebe?](https://neukundenallianz.de/ratgeber-google-ads-oder-meta-ads.html): Suchanzeigen bei Google oder Anzeigen auf Facebook und Instagram? Die Unterschiede, wofür sich welcher Kanal eignet und warum es oft beide braucht.
+- [Leads kaufen oder selbst generieren? Portale gegen eigene Kampagne](https://neukundenallianz.de/ratgeber-leads-kaufen-oder-selbst-generieren.html): Anfragen von Portalen kaufen oder eine eigene Kampagne aufbauen: was beides kostet, wo die Haken liegen und für wen sich was lohnt.
+- [Warum Anfragen nicht zu Aufträgen werden, und wie du das änderst](https://neukundenallianz.de/ratgeber-anfragen-in-auftraege-verwandeln.html): Zu langsamer Rückruf, kein Nachfassen, falsche Anfragen: die häufigsten Gründe, warum Anfragen versanden, und ein einfacher Ablauf dagegen.
+- [Google-Unternehmensprofil optimieren: mehr Anrufe ohne Werbebudget](https://neukundenallianz.de/ratgeber-google-unternehmensprofil-optimieren.html): Wie lokale Betriebe ihr Google-Profil richtig pflegen: Name, Kategorien, Fotos, Bewertungen und die Fehler, die zu einer Sperrung führen können.
 
 ## Branchen
 - [Garten- und Landschaftsbau](https://neukundenallianz.de/neukunden-fuer-garten-und-landschaftsbau.html): Terrassen, Pflaster, Zäune, ganze Gärten: Aufträge mit fünfstelligen Summen, aber Anfragen, die oft nur nach einem Preis für Rasenmähen fragen. Wir bauen die Strecke, über die Gartenbesitzer kommen, die ein echtes Projekt haben.

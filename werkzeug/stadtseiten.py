@@ -67,6 +67,54 @@ SCHRITTE = [
  ("04","Nachschärfen","Wir sehen, welche Anzeige zieht, und verschieben das Budget dorthin."),
 ]
 BRANCHEN = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"branchen.json"),encoding="utf-8"))
+RATGEBER = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),"ratgeber.json"),encoding="utf-8"))
+def ratgeber_links():
+    return "".join(f'<a href="/ratgeber-{r["slug"]}.html">{e(r["titel"].split(":")[0])}</a>' for r in RATGEBER)
+
+def ratgeberseite(r):
+    url = f"{BASIS}/ratgeber-{r['slug']}.html"
+    ld = json.dumps([{"@context":"https://schema.org","@type":"Article","@id":url+"#artikel","headline":r["titel"],
+       "description":r["besch"],"url":url,"inLanguage":"de-DE","datePublished":"2026-12-23","dateModified":HEUTE,
+       "image":f"{BASIS}/nka-logo.png",
+       "author":{"@type":"Person","name":"Paul Niklas Fasterding","url":BASIS+"/"},
+       "publisher":{"@type":"Organization","@id":BASIS+"/#firma","name":MARKE,"logo":{"@type":"ImageObject","url":f"{BASIS}/nka-logo.png"}},
+       "mainEntityOfPage":url},
+      {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+         {"@type":"ListItem","position":1,"name":"Startseite","item":BASIS+"/"},
+         {"@type":"ListItem","position":2,"name":"Ratgeber","item":BASIS+"/ratgeber.html"},
+         {"@type":"ListItem","position":3,"name":r["titel"],"item":url}]}], ensure_ascii=False)
+    teile = "".join(f'<h2 style="margin-top:44px">{e(h)}</h2>' + "".join(f'<p style="margin-top:14px">{e(x)}</p>' for x in ps)
+                    for h,ps in r["abschnitte"])
+    weitere = "".join(f'<a href="/ratgeber-{x["slug"]}.html">{e(x["titel"].split(":")[0])}</a>' for x in RATGEBER if x is not r)
+    body = f"""
+<main>
+<article>
+<section class="hero"><div class="wrap" style="max-width:780px">
+  <span class="chip"><i></i>Ratgeber</span>
+  <h1>{e(r['h1'])}</h1>
+  <p class="lead">{e(r['einstieg'])}</p>
+  <p class="fuss-klein" style="margin-top:18px">Von Paul Fasterding, Neukunden Allianz · Hannover</p>
+</div></section>
+<section class="band"><div class="wrap" style="max-width:780px;font-size:17px;line-height:1.7">{teile}</div></section>
+</article>
+<section><div class="wrap mitte">
+  <span class="chip"><i></i>Erstgespräch</span>
+  <h2 style="margin-top:18px">Lieber gleich für deinen Betrieb <em class="ak">durchrechnen</em>?</h2>
+  <p class="lead" style="margin-top:16px">20 Minuten, kostenlos. Wir schauen uns Angebot, Gebiet und Auftragswert an und sagen dir ehrlich, ob es sich lohnt.</p>
+  <div class="hero-knoepfe" style="justify-content:center">
+    <a class="knopf" href="/#kontakt">Erstgespräch vereinbaren<span class="pfeil">&rarr;</span></a>
+  </div>
+</div></section>
+</main>
+"""
+    nah_block = f"""<section class="band"><div class="wrap">
+  <span class="chip"><i></i>Weiterlesen</span>
+  <div class="orte" style="margin-top:18px">{weitere}<a href="/ratgeber.html">Alle Artikel</a></div>
+  <span class="chip" style="margin-top:34px"><i></i>Branchen</span>
+  <div class="orte" style="margin-top:18px">{branchen_links()}</div>
+</div></section>"""
+    return kopf(r["titel"] + " | " + MARKE, r["besch"], url, ld) + body + fuss(nah_block)
+
 def branchen_links():
     return "".join(f'<a href="/neukunden-fuer-{b["slug"]}.html">{e(b["name"])}</a>' for b in BRANCHEN)
 
@@ -111,6 +159,7 @@ def kopf(titel, beschreibung, url, jsonld):
     <a href="/#leistungen">Leistungen</a>
     <a href="/#ablauf">Ablauf</a>
     <a href="/branchen.html">Branchen</a>
+    <a href="/ratgeber.html">Ratgeber</a>
     <a href="/standorte.html">Standorte</a>
   </nav>
   <span class="kopf-knoepfe"><a class="knopf knopf-still kundenzugang" href="https://nka-kundenportal.pages.dev" rel="noopener">Kundenzugang</a><a class="knopf" href="/#kontakt">Erstgespräch<span class="pfeil">&rarr;</span></a></span>
@@ -125,6 +174,7 @@ def fuss(nah_html=""):
     <div class="fuss-weg">
       <a href="/">Startseite</a>
       <a href="/branchen.html">Branchen</a>
+      <a href="/ratgeber.html">Ratgeber</a>
       <a href="/standorte.html">Standorte</a>
       <a href="/impressum.html">Impressum</a>
       <a href="/datenschutz.html">Datenschutz</a>
@@ -334,6 +384,8 @@ def branchenseite(b, staedte):
     nah_block = f"""<section class="band"><div class="wrap">
   <span class="chip"><i></i>Weitere Branchen</span>
   <div class="orte" style="margin-top:18px">{andere}<a href="/branchen.html">Alle Branchen</a></div>
+  <span class="chip" style="margin-top:34px"><i></i>Ratgeber</span>
+  <div class="orte" style="margin-top:18px">{ratgeber_links()}</div>
   <span class="chip" style="margin-top:34px"><i></i>Standorte</span>
   <div class="orte" style="margin-top:18px">{gross}<a href="/standorte.html">Alle Standorte</a></div>
 </div></section>"""
@@ -403,9 +455,31 @@ def main():
              "Wie wir für Dachdecker, GaLaBau, SHK, Photovoltaik, Maler, Elektriker, Tischler, Fensterbauer, Praxen und Reinigungsfirmen neue Kunden gewinnen.",
              burl, bld) + bbody + fuss())
     print(f"{len(BRANCHEN)} Branchenseiten und branchen.html geschrieben")
+    for r in RATGEBER:
+        open(os.path.join(ROOT,f"ratgeber-{r['slug']}.html"),"w",encoding="utf-8").write(ratgeberseite(r))
+    rurl = f"{BASIS}/ratgeber.html"
+    rkarten = "".join(f'<a class="karte" href="/ratgeber-{r["slug"]}.html" style="display:block;text-decoration:none;color:inherit">'
+                      f'<h3>{e(r["titel"])}</h3><p>{e(r["besch"])}</p></a>' for r in RATGEBER)
+    rld = json.dumps({"@context":"https://schema.org","@type":"CollectionPage","name":"Ratgeber","url":rurl,
+      "hasPart":[{"@type":"Article","headline":r["titel"],"url":f"{BASIS}/ratgeber-{r['slug']}.html"} for r in RATGEBER]},
+      ensure_ascii=False)
+    open(os.path.join(ROOT,"ratgeber.html"),"w",encoding="utf-8").write(
+        kopf("Ratgeber: Neukunden gewinnen für Handwerk und Dienstleister | "+MARKE,
+             "Ehrliche Antworten auf die Fragen, die uns Betriebe stellen: Kunden gewinnen, Meta Ads, Google Ads, Leads kaufen, Google-Profil und Nachfassen.",
+             rurl, rld) + f"""
+<main>
+<section class="hero"><div class="wrap">
+  <span class="chip"><i></i>Ratgeber</span>
+  <h1>Was wir Betrieben <em class="ak">erklären</em>.</h1>
+  <p class="lead">Die Fragen, die in fast jedem Erstgespräch kommen, mit ehrlichen Antworten. Ohne Versprechen, die keiner halten kann.</p>
+</div></section>
+<section class="band"><div class="wrap"><div class="raster raster-2">{rkarten}</div></div></section>
+</main>""" + fuss())
+    print(f"{len(RATGEBER)} Ratgeber-Artikel und ratgeber.html geschrieben")
 
-    eintraege = [(BASIS+"/","1.0"),(burl,"0.8"),(url,"0.8"),(BASIS+"/impressum.html","0.2"),(BASIS+"/datenschutz.html","0.2")]
+    eintraege = [(BASIS+"/","1.0"),(burl,"0.8"),(rurl,"0.8"),(url,"0.8"),(BASIS+"/impressum.html","0.2"),(BASIS+"/datenschutz.html","0.2")]
     eintraege += [(f"{BASIS}/neukunden-fuer-{b['slug']}.html","0.8") for b in BRANCHEN]
+    eintraege += [(f"{BASIS}/ratgeber-{r['slug']}.html","0.8") for r in RATGEBER]
     eintraege += [(f"{BASIS}/{d}","0.7") for n,b,d in namen]
     sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     for u,p in eintraege:
@@ -444,6 +518,7 @@ Sitemap: {BASIS}/sitemap.xml
     print("robots.txt geschrieben")
 
     staedte_liste = "\n".join(f"- [{n}]({BASIS}/{d}): Neukundengewinnung für Betriebe in {n}, {b}" for n,b,d in namen)
+    ratgeber_liste = "\n".join(f"- [{r['titel']}]({BASIS}/ratgeber-{r['slug']}.html): {r['besch']}" for r in RATGEBER)
     branchen_liste = "\n".join(f"- [{b['name']}]({BASIS}/neukunden-fuer-{b['slug']}.html): {b['lead']}" for b in BRANCHEN)
     kontakt = f"- Telefon: {TEL}\n" if TEL else ""
     kontakt += f"- E-Mail: {MAIL}\n" if MAIL else ""
@@ -468,6 +543,10 @@ f"""# {MARKE}
 - [Startseite]({BASIS}/): Angebot, Ablauf und Kontakt
 - [Standorte]({BASIS}/standorte.html): alle Städte
 - [Branchen]({BASIS}/branchen.html): wie wir je Branche vorgehen
+- [Ratgeber]({BASIS}/ratgeber.html): Artikel zur Neukundengewinnung
+
+## Ratgeber
+{ratgeber_liste}
 
 ## Branchen
 {branchen_liste}
